@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 Ayuda Informática | Reparación de Cómputo, MyBusiness POS, CCTV y Redes en Acapulco</title>
+    <meta name="description" content="F1 Ayuda Informática en Plaza Digital Local 57, Acapulco. Mantenimiento y reparación de computadoras, cámaras de videovigilancia, MyBusiness POS, cableado de redes y venta de accesorios.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        /* PANTONE 17-4041 TCX - Marina (Color Principal) */
+                        marina: {
+                            50: '#f2f7fd',
+                            100: '#e3effa',
+                            200: '#c1ddf4',
+                            300: '#8bc1ec',
+                            400: '#68a1d8',
+                            500: '#4F84C4', /* Oficial */
+                            600: '#3b6ba8',
+                            700: '#305688',
+                            800: '#2b4971',
+                            900: '#273e5e',
+                        },
+                        /* PANTONE 16-5825 TCX - Gumdrop Green (Color Secundario) */
+                        gumdrop: {
+                            50: '#effaf6',
+                            100: '#d8f3e9',
+                            200: '#b4e6d5',
+                            300: '#83d2ba',
+                            400: '#4fb89b',
+                            500: '#2EA785', /* Oficial */
+                            600: '#21876b',
+                            700: '#1d6c57',
+                            800: '#1b5646',
+                            900: '#17473b',
+                        },
+                        /* Fondos Corporativos Oscuros */
+                        navy: {
+                            800: '#132038',
+                            900: '#0B1528',
+                            950: '#070D19',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at 85% 20%, rgba(79, 132, 196, 0.28) 0%, transparent 45%),
+                        radial-gradient(circle at 15% 80%, rgba(46, 167, 133, 0.22) 0%, transparent 45%),
+                        #0B1528;
+        }
+        .brand-gradient-text {
+            background: linear-gradient(135deg, #8bc1ec 0%, #4F84C4 45%, #2EA785 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .brand-gradient-bg {
+            background: linear-gradient(135deg, #4F84C4 0%, #2EA785 100%);
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-700 bg-slate-50 antialiased selection:bg-marina-500 selection:text-white">
+
+    <!-- Top Bar Informativa con Dirección y Teléfonos -->
+    <div class="bg-navy-950 text-slate-300 text-xs py-2.5 border-b border-white/10 hidden md:block">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <div class="flex items-center gap-6">
+                <span class="flex items-center gap-2">
+                    <i class="fa-solid fa-location-dot text-gumdrop-400"></i>
+                    <strong>Plaza Digital Local 57</strong> — Av. Vasco Núñez de Balboa No. 24 Esq. Capitán Malaspina, Col. Hornos, Acapulco, Gro.
+                </span>
+            </div>
+            <div class="flex items-center gap-5 font-medium">
+                <a href="tel:7445363347" class="hover:text-gumdrop-400 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-marina-400"></i> 744 536 3347
+                </a>
+                <span class="text-slate-600">|</span>
+                <a href="tel:7444536620" class="hover:text-gumdrop-400 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-marina-400"></i> 744 453 6620
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar Principal -->
+    <nav class="sticky top-0 w-full z-50 glass-effect border-b border-slate-200/80 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center transition-all duration-300" id="navbar-container">
+                <!-- Logo F1 Ayuda Informática -->
+                <a href="#inicio" class="flex-shrink-0 flex items-center gap-3 cursor-pointer group">
+                    <div class="w-12 h-12 rounded-xl overflow-hidden border-2 border-marina-500 shadow-md shadow-marina-500/15 bg-white p-0.5 group-hover:scale-105 transition">
+                        <img src="logo-f1-ayuda.jpg" alt="Logo F1 Ayuda Informática" class="w-11 h-11 object-cover rounded-lg">
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-heading font-extrabold text-lg xl:text-xl text-navy-900 tracking-tight leading-none">F1 Ayuda Informática</span>
+                        <span class="text-[10px] text-gumdrop-600 font-semibold mt-1 tracking-normal">CÓMPUTO • MYBUSINESS POS • CCTV</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex space-x-6 items-center">
+                    <a href="#computo" class="text-slate-600 hover:text-marina-500 font-medium transition text-sm">Reparación PC</a>
+                    <a href="#cctv-redes" class="text-slate-600 hover:text-marina-500 font-medium transition text-sm">Cámaras & Redes</a>
+                    <a href="#mybusiness" class="text-slate-600 hover:text-marina-500 font-medium transition text-sm">MyBusiness POS</a>
+                    <a href="#catalogo" class="text-slate-600 hover:text-marina-500 font-medium transition text-sm flex items-center gap-1.5">
+                        <span>Accesorios & Tienda</span>
+                        <span class="py-0.5 px-2 rounded-full bg-gumdrop-100 text-gumdrop-700 text-[10px] font-bold uppercase">Online</span>
+                    </a>
+                    <a href="#contacto" class="text-slate-600 hover:text-marina-500 font-medium transition text-sm">Ubicación</a>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="hidden lg:flex items-center gap-3">
+                    <a href="tienda/index.html" class="bg-marina-50 hover:bg-marina-100 text-marina-700 border border-marina-200 px-4 py-2.5 rounded-xl font-semibold transition flex items-center gap-2 text-sm">
+                        <i class="fa-solid fa-cart-shopping text-marina-500"></i>
+                        <span>Tienda en Línea</span>
+                    </a>
+                    <a href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20solicito%20informaci%C3%B3n%20sobre%20sus%20servicios%20o%20productos." target="_blank" class="bg-gumdrop-500 hover:bg-gumdrop-600 text-white px-5 py-2.5 rounded-xl font-semibold transition shadow-md shadow-gumdrop-500/20 hover:shadow-lg flex items-center gap-2 text-sm">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>Cotizar Ahora</span>
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="lg:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-700 hover:text-marina-500 focus:outline-none p-2">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-4 pt-3 pb-6 space-y-3 shadow-xl">
+            <a href="#computo" class="block py-2 text-slate-700 font-medium hover:text-marina-500">Mantenimiento y Reparación de Cómputo</a>
+            <a href="#cctv-redes" class="block py-2 text-slate-700 font-medium hover:text-marina-500">Videovigilancia (CCTV) y Redes Locales</a>
+            <a href="#mybusiness" class="block py-2 text-slate-700 font-medium hover:text-marina-500">MyBusiness POS y Equipo Punto de Venta</a>
+            <a href="#catalogo" class="block py-2 text-slate-700 font-medium hover:text-marina-500">Consumibles, Accesorios y Tienda</a>
+            <a href="#contacto" class="block py-2 text-slate-700 font-medium hover:text-marina-500">Ubicación (Plaza Digital Local 57)</a>
+            <div class="pt-2 flex flex-col gap-2">
+                <a href="tienda/index.html" class="w-full bg-marina-500 text-white py-3 rounded-xl font-semibold flex items-center justify-center gap-2 shadow-sm">
+                    <i class="fa-solid fa-cart-shopping"></i> Ir a Tienda en Línea
+                </a>
+                <a href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20solicito%20informaci%C3%B3n%20sobre%20sus%20servicios." target="_blank" class="w-full bg-gumdrop-500 text-white py-3 rounded-xl font-semibold flex items-center justify-center gap-2 shadow-md">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp: 744 536 3347
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="py-20 lg:py-28 hero-gradient text-white relative overflow-hidden">
+        <!-- Background Grid Pattern -->
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,#ffffff0a_1px,transparent_1px),linear-gradient(to_bottom,#ffffff0a_1px,transparent_1px)] bg-[size:28px_28px]"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Columna Izquierda: Mensaje Principal -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-marina-500/20 text-marina-200 text-xs font-semibold border border-marina-400/30 mb-6">
+                        <i class="fa-solid fa-location-dot text-gumdrop-400"></i>
+                        <span>Visítanos en Plaza Digital Local 57 • Col. Hornos, Acapulco</span>
+                    </div>
+
+                    <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                        Tu Aliado Tecnológico en <span class="brand-gradient-text">Cómputo, Punto de Venta</span> y Seguridad
+                    </h1>
+
+                    <p class="text-lg text-slate-300 mb-8 font-light leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        Soluciones integrales para hogares, pequeñas y medianas empresas: reparación experta de computadoras, sistemas <strong>MyBusiness POS</strong>, cámaras de videovigilancia, redes locales y venta de accesorios.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4 mb-10">
+                        <a href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20necesito%20cotizar%20un%20servicio%20o%20equipo." target="_blank" class="bg-gumdrop-500 hover:bg-gumdrop-600 text-white px-7 py-4 rounded-xl font-heading font-semibold text-center transition shadow-lg shadow-gumdrop-500/25 flex justify-center items-center gap-2.5">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            Atención por WhatsApp
+                        </a>
+                        <a href="#catalogo" class="bg-white/10 hover:bg-white/15 border border-white/20 text-white px-7 py-4 rounded-xl font-heading font-semibold text-center transition backdrop-blur-sm flex justify-center items-center gap-2">
+                            <i class="fa-solid fa-microchip text-marina-300"></i>
+                            Ver Consumibles y Equipos
+                        </a>
+                    </div>
+
+                    <!-- Teléfonos rápidos -->
+                    <div class="flex flex-wrap justify-center lg:justify-start items-center gap-6 pt-6 border-t border-white/10 text-sm text-slate-300">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-9 h-9 rounded-lg bg-marina-500/20 border border-marina-500/30 flex items-center justify-center text-marina-300">
+                                <i class="fa-solid fa-phone-volume"></i>
+                            </div>
+                            <div class="text-left">
+                                <span class="text-xs text-slate-400 block">Líneas Directas</span>
+                                <a href="tel:7445363347" class="font-semibold text-white hover:text-gumdrop-400">744 536 3347</a>
+                                <span class="mx-1 text-slate-500">|</span>
+                                <a href="tel:7444536620" class="font-semibold text-white hover:text-gumdrop-400">744 453 6620</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Tarjeta Destacada con Logotipo y Resumen de 4 Pilares -->
+                <div class="lg:col-span-5">
+                    <div class="bg-navy-800/90 border border-marina-500/40 rounded-3xl p-7 md:p-8 shadow-2xl relative backdrop-blur-md">
+                        <div class="flex items-center gap-4 pb-6 mb-6 border-b border-white/10">
+                            <img src="logo-f1-ayuda.jpg" alt="F1 Ayuda Informática" class="w-20 h-20 rounded-2xl object-cover border-2 border-gumdrop-500 shadow-lg bg-white p-0.5">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-gumdrop-400">Centro de Soluciones TI</span>
+                                <h2 class="font-heading text-2xl font-bold text-white">F1 Ayuda Informática</h2>
+                                <p class="text-xs text-slate-300 mt-0.5">Hogar • Pequeñas y Medianas Empresas</p>
+                            </div>
+                        </div>
+
+                        <p class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-4">¿En qué podemos ayudarte hoy?</p>
+
+                        <div class="space-y-3">
+                            <a href="#computo" class="flex items-center justify-between p-3.5 rounded-xl bg-navy-900/90 border border-white/10 hover:border-marina-400 transition group">
+                                <div class="flex items-center gap-3.5">
+                                    <div class="w-10 h-10 rounded-lg bg-marina-500/20 text-marina-300 flex items-center justify-center">
+                                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-heading font-semibold text-sm text-white group-hover:text-marina-300 transition">Reparación y Mantenimiento PC</h3>
+                                        <p class="text-xs text-slate-400">Discos SSD, fuentes, respaldos y software</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-xs text-slate-500 group-hover:text-white"></i>
+                            </a>
+
+                            <a href="#cctv-redes" class="flex items-center justify-between p-3.5 rounded-xl bg-navy-900/90 border border-white/10 hover:border-gumdrop-400 transition group">
+                                <div class="flex items-center gap-3.5">
+                                    <div class="w-10 h-10 rounded-lg bg-gumdrop-500/20 text-gumdrop-300 flex items-center justify-center">
+                                        <i class="fa-solid fa-video"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-heading font-semibold text-sm text-white group-hover:text-gumdrop-300 transition">Videovigilancia y Redes LAN</h3>
+                                        <p class="text-xs text-slate-400">Cámaras CCTV y cableado estructurado PyME</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-xs text-slate-500 group-hover:text-white"></i>
+                            </a>
+
+                            <a href="#mybusiness" class="flex items-center justify-between p-3.5 rounded-xl bg-navy-900/90 border border-white/10 hover:border-marina-400 transition group">
+                                <div class="flex items-center gap-3.5">
+                                    <div class="w-10 h-10 rounded-lg bg-marina-500/20 text-marina-300 flex items-center justify-center">
+                                        <i class="fa-solid fa-cash-register"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-heading font-semibold text-sm text-white group-hover:text-marina-300 transition">MyBusiness POS y Hardware</h3>
+                                        <p class="text-xs text-slate-400">Licencias, miniprinter, lectores y cajones</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-xs text-slate-500 group-hover:text-white"></i>
+                            </a>
+
+                            <a href="#catalogo" class="flex items-center justify-between p-3.5 rounded-xl bg-navy-900/90 border border-white/10 hover:border-gumdrop-400 transition group">
+                                <div class="flex items-center gap-3.5">
+                                    <div class="w-10 h-10 rounded-lg bg-gumdrop-500/20 text-gumdrop-300 flex items-center justify-center">
+                                        <i class="fa-solid fa-computer"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-heading font-semibold text-sm text-white group-hover:text-gumdrop-300 transition">Accesorios y Consumibles</h3>
+                                        <p class="text-xs text-slate-400">Monitores, No-Break, USB, discos, switches</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-xs text-slate-500 group-hover:text-white"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PILAR 1: Mantenimiento y Reparación de Equipos de Cómputo -->
+    <section id="computo" class="py-24 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="inline-block py-1 px-3.5 rounded-full bg-marina-50 text-marina-600 font-semibold text-xs uppercase tracking-wider mb-3 border border-marina-200">
+                    Servicio Técnico Especializado
+                </span>
+                <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy-900 mb-4">
+                    Mantenimiento y Reparación de Equipos de Cómputo
+                </h2>
+                <p class="text-slate-600">
+                    Devolvemos la velocidad, estabilidad y vida útil a tus computadoras de escritorio y laptops con diagnósticos honestos y refacciones de calidad.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- Card 1 -->
+                <div class="bg-slate-50 rounded-2xl p-7 border border-slate-200 hover:border-marina-400 hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-marina-500 text-white flex items-center justify-center text-xl mb-5 shadow-md shadow-marina-500/20">
+                        <i class="fa-solid fa-broom"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-navy-900 mb-2">Mantenimiento Preventivo</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                        Limpieza interna profunda de componentes, cambio de pasta térmica de alto rendimiento, lubricación de ventiladores y optimización del sistema para evitar sobrecalentamiento.
+                    </p>
+                    <span class="text-xs font-semibold text-gumdrop-600 flex items-center gap-1.5">
+                        <i class="fa-solid fa-circle-check"></i> Alarga la vida útil de tu PC o Laptop
+                    </span>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-slate-50 rounded-2xl p-7 border border-slate-200 hover:border-marina-400 hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-marina-500 text-white flex items-center justify-center text-xl mb-5 shadow-md shadow-marina-500/20">
+                        <i class="fa-solid fa-hard-drive"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-navy-900 mb-2">Cambio y Actualización de Disco Duro</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                        Reemplazo de discos duros dañados o lentos por unidades de estado sólido (SSD) de alta velocidad. Tu equipo encenderá y abrirá tus programas hasta 10 veces más rápido.
+                    </p>
+                    <span class="text-xs font-semibold text-gumdrop-600 flex items-center gap-1.5">
+                        <i class="fa-solid fa-circle-check"></i> Solución definitiva a equipos lentos
+                    </span>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-slate-50 rounded-2xl p-7 border border-slate-200 hover:border-marina-400 hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-marina-500 text-white flex items-center justify-center text-xl mb-5 shadow-md shadow-marina-500/20">
+                        <i class="fa-solid fa-plug-circle-bolt"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-navy-900 mb-2">Cambio de Fuente de Poder</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                        Diagnóstico eléctrico y reemplazo de fuentes de alimentación quemadas o inestables por variaciones de voltaje, protegiendo tu tarjeta madre y discos duros.
+                    </p>
+                    <span class="text-xs font-semibold text-gumdrop-600 flex items-center gap-1.5">
+                        <i class="fa-solid fa-circle-check"></i> Si tu PC no enciende, la revisamos
+                    </span>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-slate-50 rounded-2xl p-7 border border-slate-200 hover:border-marina-400 hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-gumdrop-500 text-white flex items-center justify-center text-xl mb-5 shadow-md shadow-gumdrop-500/20">
+                        <i class="fa-solid fa-shield-heart"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-navy-900 mb-2">Respaldo y Recuperación de Información</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                        Extracción y resguardo seguro de tus documentos contables, fotos, bases de datos y archivos críticos antes de formatear o desde equipos que ya no inician Windows.
+                    </p>
+                    <span class="text-xs font-semibold text-marina-600 flex items-center gap-1.5">
+                        <i class="fa-solid fa-lock"></i> Total confidencialidad de tus datos
+                    </span>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="bg-slate-50 rounded-2xl p-7 border border-slate-200 hover:border-marina-400 hover:shadow-lg transition">
+                    <div class="w-12 h-12 rounded-xl bg-gumdrop-500 text-white flex items-center justify-center text-xl mb-5 shadow-md shadow-gumdrop-500/20">
+                        <i class="fa-brands fa-windows"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-bold text-navy-900 mb-2">Instalación de Software y Antivirus</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                        Instalación y configuración de sistema operativo, paquetería de oficina, controladores de impresoras, eliminación de virus y programas administrativos.
+                    </p>
+                    <span class="text-xs font-semibold text-marina-600 flex items-center gap-1.5">
+                        <i class="fa-solid fa-circle-check"></i> Equipo listo para trabajar o estudiar
+                    </span>
+                </div>
+
+                <!-- CTA Card -->
+                <div class="bg-navy-900 text-white rounded-2xl p-7 border-2 border-marina-500 flex flex-col justify-between shadow-xl">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-gumdrop-400">Diagnóstico Confiable</span>
+                        <h3 class="font-heading text-xl font-bold mt-1 mb-3">¿Tu computadora falla, se apaga o está muy lenta?</h3>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-6">
+                            Tráela a nuestro local en <strong>Plaza Digital Local 57</strong> o escríbenos por WhatsApp para darte una valoración clara y presupuesto sin sorpresas.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20necesito%20revisi%C3%B3n%20o%20mantenimiento%20para%20mi%20computadora." target="_blank" class="w-full py-3.5 px-4 rounded-xl bg-gumdrop-500 hover:bg-gumdrop-600 text-white font-heading font-semibold text-sm text-center transition flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Cotizar Reparación por WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PILAR 2: Cámaras de Videovigilancia (CCTV) y Redes Locales -->
+    <section id="cctv-redes" class="py-24 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="inline-block py-1 px-3.5 rounded-full bg-gumdrop-50 text-gumdrop-600 font-semibold text-xs uppercase tracking-wider mb-3 border border-gumdrop-200">
+                    Seguridad y Conectividad
+                </span>
+                <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy-900 mb-4">
+                    Videovigilancia (CCTV) y Cableado de Redes Locales
+                </h2>
+                <p class="text-slate-600">
+                    Protege tu patrimonio y mantén conectadas todas las áreas de tu empresa o domicilio con instalaciones limpias, estables y garantizadas.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <!-- Bloque CCTV -->
+                <div class="bg-white rounded-3xl p-8 md:p-10 border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-marina-50 text-marina-500 flex items-center justify-center text-2xl border border-marina-100">
+                                <i class="fa-solid fa-video"></i>
+                            </div>
+                            <span class="py-1 px-3 rounded-full bg-marina-50 text-marina-700 text-xs font-bold">
+                                Hogares • Pequeñas y Medianas Empresas
+                            </span>
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-navy-900 mb-3">
+                            Venta e Instalación de Cámaras de Videovigilancia
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Supervisa tu negocio, bodega, mostrador o casa en tiempo real desde tu celular sin importar dónde te encuentres. Diseñamos el circuito cerrado ideal según los puntos ciegos de tu inmueble.
+                        </p>
+                        <ul class="space-y-3 text-sm text-slate-700 mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-gumdrop-500 mt-1"></i>
+                                <span><strong>Kits DVR / NVR de Alta Definición:</strong> Visión nocturna infrarroja y grabación continua o por movimiento.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-gumdrop-500 mt-1"></i>
+                                <span><strong>Monitoreo en tu Celular:</strong> Configuración de aplicación móvil para ver tus cámaras en vivo 24/7.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-gumdrop-500 mt-1"></i>
+                                <span><strong>Mantenimiento a Sistemas Existentes:</strong> Revisión de cámaras sin señal, cambio de transceptores, fuentes y discos de grabación.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20me%20interesa%20cotizar%20c%C3%A1maras%20de%20videovigilancia." target="_blank" class="w-full py-3.5 px-6 rounded-xl bg-marina-500 hover:bg-marina-600 text-white font-heading font-semibold text-sm text-center transition flex items-center justify-center gap-2 shadow-md shadow-marina-500/20">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Solicitar Cotización de Cámaras
+                    </a>
+                </div>
+
+                <!-- Bloque Redes Locales -->
+                <div class="bg-white rounded-3xl p-8 md:p-10 border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-gumdrop-50 text-gumdrop-600 flex items-center justify-center text-2xl border border-gumdrop-100">
+                                <i class="fa-solid fa-network-wired"></i>
+                            </div>
+                            <span class="py-1 px-3 rounded-full bg-gumdrop-50 text-gumdrop-700 text-xs font-bold">
+                                Especial para PyMEs y Comercios
+                            </span>
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-navy-900 mb-3">
+                            Cableado de Redes Locales (LAN) para Empresas
+                        </h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Una red mal instalada provoca cortes en el punto de venta, impresoras que no responden e internet lento. Tendemos y organizamos tu red local para que todos tus equipos trabajen sin interrupciones.
+                        </p>
+                        <ul class="space-y-3 text-sm text-slate-700 mb-8">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-marina-500 mt-1"></i>
+                                <span><strong>Cableado Estructurado Voz y Datos:</strong> Tendido de cable UTP (Cat 5e / Cat 6), canaleta, nodos RJ45 y peinado de cables.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-marina-500 mt-1"></i>
+                                <span><strong>Interconexión de Cajas y Servidores:</strong> Conecta tu servidor MyBusiness POS con tus estaciones de cobro e impresoras de red.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-marina-500 mt-1"></i>
+                                <span><strong>Instalación de Switches yPuntos de Acceso:</strong> Expansión de puertos de red y cobertura Wi-Fi empresarial.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20necesito%20cotizar%20cableado%20o%20configuraci%C3%B3n%20de%20red%20local%20para%20mi%20negocio." target="_blank" class="w-full py-3.5 px-6 rounded-xl bg-gumdrop-500 hover:bg-gumdrop-600 text-white font-heading font-semibold text-sm text-center transition flex items-center justify-center gap-2 shadow-md shadow-gumdrop-500/20">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Cotizar Proyecto de Red Local
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PILAR 3: MyBusiness POS y Hardware Punto de Venta para PyMEs -->
+    <section id="mybusiness" class="py-24 bg-navy-900 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="inline-block py-1 px-3.5 rounded-full bg-marina-500/20 text-marina-300 font-semibold text-xs uppercase tracking-wider mb-3 border border-marina-400/30">
+                    Soluciones para Pequeñas y Medianas Empresas
+                </span>
+                <h2 class="font-heading text-3xl md:text-4xl font-bold mb-4">
+                    Software <span class="brand-gradient-text">MyBusiness POS</span> y Equipamiento Punto de Venta
+                </h2>
+                <p class="text-slate-300">
+                    Controla tus ventas, entradas de almacén, cortes de caja y clientes. Te entregamos el software configurado, asesoría personalizada y los componentes físicos listos para cobrar.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
+                <!-- Columna Software MyBusiness POS -->
+                <div class="lg:col-span-6 bg-navy-800/90 rounded-3xl p-8 border border-marina-500/40 flex flex-col justify-between">
+                    <div>
+                        <div class="inline-flex items-center gap-2 text-gumdrop-400 text-xs font-bold uppercase tracking-wider mb-3">
+                            <i class="fa-solid fa-code"></i> Software + Implementación + Asesoría
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-white mb-4">
+                            Venta, Implementación y Soporte de MyBusiness POS
+                        </h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-6">
+                            Ideales para abarrotes, ferreterías, farmacias, papelerías, boutiques, refaccionarias y comercios en general que buscan control total de su inventario y efectivo.
+                        </p>
+
+                        <div class="space-y-4 mb-8">
+                            <div class="bg-navy-900/80 p-4 rounded-xl border border-white/10">
+                                <h4 class="font-heading font-semibold text-white text-sm mb-1 flex items-center gap-2">
+                                    <i class="fa-solid fa-certificate text-marina-400"></i> Licencias Oficiales e Instalación
+                                </h4>
+                                <p class="text-xs text-slate-300">Configuración de base de datos SQL Server, formatos de ticket con tu logo, usuarios y permisos de cajero.</p>
+                            </div>
+                            <div class="bg-navy-900/80 p-4 rounded-xl border border-white/10">
+                                <h4 class="font-heading font-semibold text-white text-sm mb-1 flex items-center gap-2">
+                                    <i class="fa-solid fa-sliders text-gumdrop-400"></i> Asesoría, Capacitación y Ajustes a Medida
+                                </h4>
+                                <p class="text-xs text-slate-300">Te enseñamos a dar de alta productos, realizar compras, inventarios y cortes de caja. Solucionamos errores y adaptamos módulos en VBScript.</p>
+                            </div>
+                            <div class="bg-navy-900/80 p-4 rounded-xl border border-gumdrop-500/40">
+                                <h4 class="font-heading font-semibold text-gumdrop-300 text-sm mb-1 flex items-center gap-2">
+                                    <i class="fa-solid fa-cloud-arrow-up text-gumdrop-400"></i> Sincronización con Tienda en Línea
+                                </h4>
+                                <p class="text-xs text-slate-300">¿Quieres llevar tu inventario físico a internet? Conectamos tu MyBusiness POS para que tus existencias se actualicen automáticamente en la nube.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20me%20interesa%20el%20software%20MyBusiness%20POS%20y%20asesor%C3%ADa." target="_blank" class="w-full py-4 px-6 rounded-xl bg-marina-500 hover:bg-marina-600 text-white font-heading font-semibold text-sm text-center transition flex items-center justify-center gap-2 shadow-lg shadow-marina-500/25">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Cotizar Software MyBusiness POS
+                    </a>
+                </div>
+
+                <!-- Columna Componentes Hardware POS -->
+                <div class="lg:col-span-6 bg-navy-800/90 rounded-3xl p-8 border border-gumdrop-500/40 flex flex-col justify-between">
+                    <div>
+                        <div class="inline-flex items-center gap-2 text-marina-300 text-xs font-bold uppercase tracking-wider mb-3">
+                            <i class="fa-solid fa-boxes-stacked"></i> Componentes Físicos para tu Caja
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-white mb-4">
+                            Equipamiento y Periféricos para Punto de Venta
+                        </h3>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-6">
+                            Adquiere componentes individuales o arma tu kit completo de punto de venta 100% compatible con MyBusiness POS:
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+                            <!-- Miniprinter -->
+                            <div class="bg-navy-900/90 p-5 rounded-2xl border border-white/10 text-center">
+                                <div class="w-12 h-12 mx-auto rounded-xl bg-marina-500/20 text-marina-300 flex items-center justify-center text-xl mb-3 border border-marina-500/30">
+                                    <i class="fa-solid fa-print"></i>
+                                </div>
+                                <h4 class="font-heading font-bold text-white text-sm mb-1">Miniprinter Térmica</h4>
+                                <p class="text-xs text-slate-400">Impresoras de tickets de 58mm y 80mm rápidas y sin tinta.</p>
+                            </div>
+
+                            <!-- Lector -->
+                            <div class="bg-navy-900/90 p-5 rounded-2xl border border-white/10 text-center">
+                                <div class="w-12 h-12 mx-auto rounded-xl bg-gumdrop-500/20 text-gumdrop-300 flex items-center justify-center text-xl mb-3 border border-gumdrop-500/30">
+                                    <i class="fa-solid fa-barcode"></i>
+                                </div>
+                                <h4 class="font-heading font-bold text-white text-sm mb-1">Lector Código de Barras</h4>
+                                <p class="text-xs text-slate-400">Escáneres láser USB, inalámbricos o de mostrador.</p>
+                            </div>
+
+                            <!-- Cajón -->
+                            <div class="bg-navy-900/90 p-5 rounded-2xl border border-white/10 text-center">
+                                <div class="w-12 h-12 mx-auto rounded-xl bg-marina-500/20 text-marina-300 flex items-center justify-center text-xl mb-3 border border-marina-500/30">
+                                    <i class="fa-solid fa-cash-register"></i>
+                                </div>
+                                <h4 class="font-heading font-bold text-white text-sm mb-1">Cajón de Dinero</h4>
+                                <p class="text-xs text-slate-400">Metálicos de uso rudo con apertura automática RJ11.</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-navy-900/80 p-4 rounded-xl border border-white/10 text-xs text-slate-300 mb-8 flex items-start gap-3">
+                            <i class="fa-solid fa-circle-info text-gumdrop-400 text-base mt-0.5"></i>
+                            <span>También contamos con <strong>computadoras completas, monitores y reguladores No-Break</strong> para proteger tu estación de cobro contra apagones.</span>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20quiero%20cotizar%20componentes%20POS%20(Miniprinter,%20Lector%20o%20Caj%C3%B3n%20de%20dinero)." target="_blank" class="w-full py-4 px-6 rounded-xl bg-gumdrop-500 hover:bg-gumdrop-600 text-white font-heading font-semibold text-sm text-center transition flex items-center justify-center gap-2 shadow-lg shadow-gumdrop-500/25">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Cotizar Miniprinter / Lector / Cajón
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PILAR 4: Venta de Consumibles, Accesorios y Preparativo para Tienda en Línea -->
+    <section id="catalogo" class="py-24 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-14 gap-6">
+                <div class="max-w-2xl">
+                    <span class="inline-block py-1 px-3.5 rounded-full bg-gumdrop-50 text-gumdrop-600 font-semibold text-xs uppercase tracking-wider mb-3 border border-gumdrop-200">
+                        Venta en Local y Próxima Tienda Online
+                    </span>
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy-900 mb-3">
+                        Consumibles, Refacciones y Accesorios de Cómputo
+                    </h2>
+                    <p class="text-slate-600">
+                        Encuentra en <strong>Plaza Digital Local 57</strong> todo lo que necesitas para equipar, proteger y actualizar tu computadora o red empresarial.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-3">
+                    <a href="tienda/index.html" class="bg-marina-500 hover:bg-marina-600 text-white px-6 py-3.5 rounded-xl font-heading font-semibold text-sm transition shadow-md shadow-marina-500/20 flex items-center gap-2">
+                        <i class="fa-solid fa-store"></i>
+                        <span>Explorar Portal de Tienda en Línea</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Grid de 8 Categorías de Consumibles y Accesorios -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-14">
+                <!-- Item 1: Monitores -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-marina-400 hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-marina-500/10 text-marina-600 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-desktop"></i>
+                            </div>
+                            <span class="text-[11px] font-semibold py-1 px-2.5 rounded-full bg-gumdrop-50 text-gumdrop-700 border border-gumdrop-200">En Stock / Pedido</span>
+                        </div>
+                        <h3 class="font-heading text-lg font-bold text-navy-900 mb-2">Monitores</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                            Pantallas LED / Full HD para oficina, hogar y mostradores de punto de venta en distintos tamaños.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20me%20interesa%20cotizar%20un%20Monitor." target="_blank" class="text-xs font-semibold text-marina-600 hover:text-gumdrop-600 flex items-center gap-1.5">
+                        <i class="fa-brands fa-whatsapp text-gumdrop-500"></i> Consultar modelos y precio
+                    </a>
+                </div>
+
+                <!-- Item 2: Reguladores y No-Break -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-marina-400 hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-gumdrop-500/10 text-gumdrop-600 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-car-battery"></i>
+                            </div>
+                            <span class="text-[11px] font-semibold py-1 px-2.5 rounded-full bg-gumdrop-50 text-gumdrop-700 border border-gumdrop-200">Protección Eléctrica</span>
+                        </div>
+                        <h3 class="font-heading text-lg font-bold text-navy-900 mb-2">Reguladores y No-Break</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                            Respaldo de batería (UPS) y regulación de voltaje indispensable para proteger tus PCs, cámaras y cajas POS.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20me%20interesa%20cotizar%20un%20Regulador%20o%20No-Break." target="_blank" class="text-xs font-semibold text-marina-600 hover:text-gumdrop-600 flex items-center gap-1.5">
+                        <i class="fa-brands fa-whatsapp text-gumdrop-500"></i> Consultar capacidades
+                    </a>
+                </div>
+
+                <!-- Item 3: Discos Duros y SSD -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-marina-400 hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-marina-500/10 text-marina-600 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-hard-drive"></i>
+                            </div>
+                            <span class="text-[11px] font-semibold py-1 px-2.5 rounded-full bg-marina-50 text-marina-700 border border-marina-200">Almacenamiento</span>
+                        </div>
+                        <h3 class="font-heading text-lg font-bold text-navy-900 mb-2">Discos Duros y SSD</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                            Unidades de estado sólido (SSD), discos mecánicos para PC/Laptop, discos externos y especiales para DVR de cámaras.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20me%20interesa%20cotizar%20un%20Disco%20Duro%20o%20SSD." target="_blank" class="text-xs font-semibold text-marina-600 hover:text-gumdrop-600 flex items-center gap-1.5">
+                        <i class="fa-brands fa-whatsapp text-gumdrop-500"></i> Consultar capacidades
+                    </a>
+                </div>
+
+                <!-- Item 4: Teclados y Mouses -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-marina-400 hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-gumdrop-500/10 text-gumdrop-600 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-keyboard"></i>
+                            </div>
+                            <span class="text-[11px] font-semibold py-1 px-2.5 rounded-full bg-gumdrop-50 text-gumdrop-700 border border-gumdrop-200">Periféricos</span>
+                        </div>
+                        <h3 class="font-heading text-lg font-bold text-navy-900 mb-2">Teclados y Mouses</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                            Kits alámbricos e inalámbricos ergonómicos, resistentes para trabajo diario de oficina, hogar o mostrador.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20me%20interesa%20cotizar%20Teclado%20o%20Mouse." target="_blank" class="text-xs font-semibold text-marina-600 hover:text-gumdrop-600 flex items-center gap-1.5">
+                        <i class="fa-brands fa-whatsapp text-gumdrop-500"></i> Consultar existencias
+                    </a>
+                </div>
+
+                <!-- Item 5: Memorias USB y Micro SD -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-marina-400 hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-marina-500/10 text-marina-600 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-sd-card"></i>
+                            </div>
+                            <span class="text-[11px] font-semibold py-1 px-2.5 rounded-full bg-marina-50 text-marina-700 border border-marina-200">Portátiles</span>
+                        </div>
+                        <h3 class="font-heading text-lg font-bold text-navy-900 mb-2">Memorias USB y Micro SD</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                            Memorias flash de alta velocidad en diversas capacidades para respaldos, celulares y cámaras de seguridad.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20me%20interesa%20cotizar%20Memorias%20USB%20o%20Micro%20SD." target="_blank" class="text-xs font-semibold text-marina-600 hover:text-gumdrop-600 flex items-center gap-1.5">
+                        <i class="fa-brands fa-whatsapp text-gumdrop-500"></i> Consultar capacidades
+                    </a>
+                </div>
+
+                <!-- Item 6: Switches de Red -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-marina-400 hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-gumdrop-500/10 text-gumdrop-600 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-server"></i>
+                            </div>
+                            <span class="text-[11px] font-semibold py-1 px-2.5 rounded-full bg-gumdrop-50 text-gumdrop-700 border border-gumdrop-200">Redes LAN</span>
+                        </div>
+                        <h3 class="font-heading text-lg font-bold text-navy-900 mb-2">Switches de Red</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                            Switches de 5, 8, 16 y 24 puertos Fast Ethernet y Gigabit para conectar múltiples computadoras, cajas y cámaras.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20me%20interesa%20cotizar%20un%20Switch%20de%20red." target="_blank" class="text-xs font-semibold text-marina-600 hover:text-gumdrop-600 flex items-center gap-1.5">
+                        <i class="fa-brands fa-whatsapp text-gumdrop-500"></i> Consultar modelos
+                    </a>
+                </div>
+
+                <!-- Item 7: Tarjetas de Red USB Inalámbricas -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-marina-400 hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-marina-500/10 text-marina-600 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-wifi"></i>
+                            </div>
+                            <span class="text-[11px] font-semibold py-1 px-2.5 rounded-full bg-marina-50 text-marina-700 border border-marina-200">Conectividad Wi-Fi</span>
+                        </div>
+                        <h3 class="font-heading text-lg font-bold text-navy-900 mb-2">Tarjetas de Red USB Wi-Fi</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                            Adaptadores inalámbricos USB de alta ganancia y doble banda para conectar PCs de escritorio o laptops a internet.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20me%20interesa%20una%20Tarjeta%20de%20Red%20USB%20Inal%C3%A1mbrica." target="_blank" class="text-xs font-semibold text-marina-600 hover:text-gumdrop-600 flex items-center gap-1.5">
+                        <i class="fa-brands fa-whatsapp text-gumdrop-500"></i> Consultar existencias
+                    </a>
+                </div>
+
+                <!-- Item 8: Fuentes, Cables y Más -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 hover:border-marina-400 hover:-translate-y-1 transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-gumdrop-500/10 text-gumdrop-600 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-plug"></i>
+                            </div>
+                            <span class="text-[11px] font-semibold py-1 px-2.5 rounded-full bg-gumdrop-50 text-gumdrop-700 border border-gumdrop-200">Refacciones</span>
+                        </div>
+                        <h3 class="font-heading text-lg font-bold text-navy-900 mb-2">Fuentes, Cables y Consumibles</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4">
+                            Fuentes de poder ATX, cables HDMI/VGA/UTP, rollos térmicos para miniprinter, memorias RAM y accesorios varios.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20busco%20una%20refacci%C3%B3n%20o%20accesorio%20de%20c%C3%B3mputo." target="_blank" class="text-xs font-semibold text-marina-600 hover:text-gumdrop-600 flex items-center gap-1.5">
+                        <i class="fa-brands fa-whatsapp text-gumdrop-500"></i> Preguntar por pieza
+                    </a>
+                </div>
+            </div>
+
+            <!-- Banner Preparativo de la Tienda en Línea Sincronizada con MyBusiness POS -->
+            <div class="rounded-3xl bg-navy-900 text-white p-8 md:p-10 border-2 border-marina-500/50 shadow-xl relative overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+                    <div class="lg:col-span-8">
+                        <div class="inline-flex items-center gap-2 py-1 px-3 rounded-full bg-gumdrop-500/20 text-gumdrop-300 text-xs font-bold uppercase tracking-wider mb-3 border border-gumdrop-500/30">
+                            <i class="fa-solid fa-rotate"></i> Catálogo Conectado a Nuestro Punto de Venta
+                        </div>
+                        <h3 class="font-heading text-2xl md:text-3xl font-bold mb-3">
+                            Conoce Nuestra Tienda en Línea Sincronizada con MyBusiness POS
+                        </h3>
+                        <p class="text-slate-300 text-sm md:text-base leading-relaxed">
+                            Estamos preparando nuestro portal de comercio electrónico donde podrás consultar en tiempo real el inventario y precios directo desde nuestro sistema de punto de venta en <strong>Plaza Digital Local 57</strong>, armar tu pedido en línea y recoger en tienda o solicitar envío.
+                        </p>
+                    </div>
+                    <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3">
+                        <a href="tienda/index.html" class="w-full py-4 px-6 rounded-xl bg-gumdrop-500 hover:bg-gumdrop-600 text-white font-heading font-semibold text-sm text-center transition flex items-center justify-center gap-2 shadow-lg shadow-gumdrop-500/25">
+                            <i class="fa-solid fa-cart-shopping"></i> Ver Vista Previa de la Tienda
+                        </a>
+                        <a href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20quiero%20verificar%20existencia%20y%20precio%20de%20un%20producto." target="_blank" class="w-full py-3.5 px-6 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-white font-heading font-semibold text-sm text-center transition flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp"></i> Pedir por WhatsApp Hoy
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Ubicación y Contacto Directo (Plaza Digital Local 57) -->
+    <section id="contacto" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="inline-block py-1 px-3.5 rounded-full bg-marina-50 text-marina-600 font-semibold text-xs uppercase tracking-wider mb-3 border border-marina-200">
+                    Atención Personalizada en Acapulco
+                </span>
+                <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy-900 mb-4">
+                    Visítanos en Plaza Digital Local 57
+                </h2>
+                <p class="text-slate-600">
+                    Contamos con local establecido en el corazón comercial de Acapulco para recibir tus equipos, mostrarte componentes POS y entregarte accesorios con total garantía.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Tarjeta de Datos de Contacto -->
+                <div class="lg:col-span-5 bg-white rounded-3xl p-8 border border-slate-200 shadow-sm flex flex-col justify-between">
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4 pb-6 border-b border-slate-100">
+                            <img src="logo-f1-ayuda.jpg" alt="F1 Ayuda Informática" class="w-16 h-16 rounded-2xl object-cover border border-marina-200">
+                            <div>
+                                <h3 class="font-heading text-xl font-bold text-navy-900">F1 Ayuda Informática</h3>
+                                <p class="text-xs text-gumdrop-600 font-semibold">Plaza Digital • Local 57</p>
+                            </div>
+                        </div>
+
+                        <!-- Dirección -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-marina-50 text-marina-500 flex items-center justify-center text-lg shrink-0 border border-marina-100">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-navy-900 text-sm mb-1">Dirección Oficial</h4>
+                                <p class="text-sm text-slate-600 leading-relaxed">
+                                    <strong>Plaza Digital Local 57</strong><br>
+                                    Av. Vasco Núñez de Balboa No. 24 Esquina con Capitán Malaspina, Col. Hornos.<br>
+                                    C.P. 39350, Acapulco, Guerrero.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Teléfonos -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-gumdrop-50 text-gumdrop-600 flex items-center justify-center text-lg shrink-0 border border-gumdrop-100">
+                                <i class="fa-solid fa-phone-volume"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-navy-900 text-sm mb-1">Teléfonos y WhatsApp</h4>
+                                <div class="space-y-1 text-sm">
+                                    <p>
+                                        <a href="tel:7445363347" class="font-semibold text-navy-900 hover:text-marina-500 transition">744 536 3347</a>
+                                        <span class="text-xs text-gumdrop-600 ml-2 font-medium">(WhatsApp y Llamadas)</span>
+                                    </p>
+                                    <p>
+                                        <a href="tel:7444536620" class="font-semibold text-navy-900 hover:text-marina-500 transition">744 453 6620</a>
+                                        <span class="text-xs text-slate-500 ml-2">(Atención Directa)</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Horario -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-marina-50 text-marina-500 flex items-center justify-center text-lg shrink-0 border border-marina-100">
+                                <i class="fa-regular fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-bold text-navy-900 text-sm mb-1">Horario de Atención</h4>
+                                <p class="text-sm text-slate-600">
+                                    Lunes a Sábado: 9:00 am – 6:00 pm
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-8 mt-8 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <a href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20me%20gustar%C3%ADa%20informaci%C3%B3n." target="_blank" class="py-3.5 px-4 rounded-xl bg-gumdrop-500 hover:bg-gumdrop-600 text-white font-heading font-semibold text-xs text-center transition flex items-center justify-center gap-2 shadow-sm">
+                            <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp Directo
+                        </a>
+                        <a href="https://maps.google.com/?q=Plaza+Digital+Av+Vasco+Nunez+de+Balboa+24+Hornos+Acapulco" target="_blank" class="py-3.5 px-4 rounded-xl bg-marina-500 hover:bg-marina-600 text-white font-heading font-semibold text-xs text-center transition flex items-center justify-center gap-2 shadow-sm">
+                            <i class="fa-solid fa-map-location-dot text-base"></i> Abrir en Google Maps
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Mapa Interactivo Embebido -->
+                <div class="lg:col-span-7 bg-white rounded-3xl p-3 border border-slate-200 shadow-sm min-h-[400px] flex flex-col">
+                    <iframe
+                        title="Ubicación F1 Ayuda Informática - Plaza Digital Local 57 Acapulco"
+                        src="https://www.google.com/maps?q=Av.+Vasco+Nu%C3%B1ez+de+Balboa+24,+Hornos,+39350+Acapulco+de+Ju%C3%A1rez,+Gro.&output=embed"
+                        class="w-full h-full min-h-[380px] rounded-2xl border-0 flex-grow"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy-950 text-white pt-16 pb-8 border-t-4 border-marina-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 mb-12">
+                <!-- Brand -->
+                <div class="col-span-1 md:col-span-2 lg:col-span-5">
+                    <div class="flex items-center gap-3.5 mb-4">
+                        <img src="logo-f1-ayuda.jpg" alt="Logo F1 Ayuda Informática" class="w-12 h-12 rounded-xl object-cover border border-gumdrop-500 bg-white p-0.5">
+                        <div>
+                            <span class="font-heading font-bold text-2xl tracking-tight block leading-none">F1 Ayuda Informática</span>
+                            <span class="text-xs text-gumdrop-400 font-medium">Soluciones Tecnológicas en Acapulco</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 text-sm mb-6 max-w-md leading-relaxed">
+                        Mantenimiento y reparación de equipos de cómputo, cámaras de videovigilancia, cableado de redes locales, implementación de MyBusiness POS y venta de consumibles y accesorios.
+                    </p>
+                </div>
+
+                <!-- Servicios -->
+                <div class="lg:col-span-3">
+                    <h4 class="font-heading text-base font-semibold mb-4 text-white">Nuestras Soluciones</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li><a href="#computo" class="hover:text-gumdrop-400 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs text-marina-400"></i> Reparación de Cómputo</a></li>
+                        <li><a href="#cctv-redes" class="hover:text-gumdrop-400 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs text-marina-400"></i> Cámaras de Videovigilancia</a></li>
+                        <li><a href="#cctv-redes" class="hover:text-gumdrop-400 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs text-marina-400"></i> Cableado de Redes Locales</a></li>
+                        <li><a href="#mybusiness" class="hover:text-gumdrop-400 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs text-marina-400"></i> MyBusiness POS y Periféricos</a></li>
+                        <li><a href="#catalogo" class="hover:text-gumdrop-400 transition flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs text-marina-400"></i> Accesorios y Consumibles</a></li>
+                        <li><a href="tienda/index.html" class="hover:text-gumdrop-400 transition flex items-center gap-2 text-gumdrop-400 font-medium"><i class="fa-solid fa-cart-shopping text-xs"></i> Tienda en Línea</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contacto -->
+                <div class="lg:col-span-4">
+                    <h4 class="font-heading text-base font-semibold mb-4 text-white">Ubicación y Teléfonos</h4>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot mt-1 text-gumdrop-400"></i>
+                            <span><strong>Plaza Digital Local 57</strong>, Av. Vasco Núñez de Balboa No. 24 Esq. Capitán Malaspina, Col. Hornos, C.P. 39350, Acapulco, Gro.</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-marina-400"></i>
+                            <div>
+                                <a href="tel:7445363347" class="text-white hover:text-gumdrop-400 transition font-semibold">744 536 3347</a>
+                                <span class="mx-1.5 text-slate-600">|</span>
+                                <a href="tel:7444536620" class="text-white hover:text-gumdrop-400 transition font-semibold">744 453 6620</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+                <p>&copy; 2026 F1 Ayuda Informática. Todos los derechos reservados.</p>
+                <p>Plaza Digital Local 57 • Acapulco, Guerrero.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20solicito%20informaci%C3%B3n%20sobre%20sus%20servicios%20o%20productos." target="_blank" class="fixed bottom-6 right-6 w-14 h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center text-3xl shadow-lg hover:bg-[#20bd5a] hover:scale-110 transition-all duration-300 z-50" title="Chatear en WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (mobileBtn && mobileMenu) {
+            mobileBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+            });
+        }
+    </script>
+</body>
+</html>

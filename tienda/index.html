@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda en Línea | F1 Ayuda Informática - Catálogo Sincronizado</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        marina: {
+                            50: '#f2f7fd',
+                            100: '#e3effa',
+                            500: '#4F84C4',
+                            600: '#3b6ba8',
+                        },
+                        gumdrop: {
+                            50: '#effaf6',
+                            100: '#d8f3e9',
+                            500: '#2EA785',
+                            600: '#21876b',
+                        },
+                        navy: {
+                            800: '#132038',
+                            900: '#0B1528',
+                            950: '#070D19',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-slate-50 text-slate-700 min-h-screen flex flex-col justify-between">
+
+    <!-- Header Tienda -->
+    <header class="bg-navy-900 text-white border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="../index.html" class="flex items-center gap-3">
+                <img src="../logo-f1-ayuda.jpg" alt="F1 Ayuda Informática" class="w-11 h-11 rounded-xl object-cover border border-gumdrop-500 bg-white p-0.5">
+                <div>
+                    <span class="font-heading font-bold text-lg block leading-none">F1 Ayuda Informática</span>
+                    <span class="text-xs text-gumdrop-500 font-semibold">TIENDA EN LÍNEA • CATÁLOGO POS</span>
+                </div>
+            </a>
+            <a href="../index.html" class="text-xs sm:text-sm font-semibold bg-white/10 hover:bg-white/15 px-4 py-2.5 rounded-xl transition flex items-center gap-2">
+                <i class="fa-solid fa-arrow-left"></i> Volver a Inicio
+            </a>
+        </div>
+    </header>
+
+    <!-- Contenido Preparativo de la Tienda -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="bg-white rounded-3xl p-8 md:p-12 border border-slate-200 shadow-sm text-center max-w-4xl mx-auto">
+            <div class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-gumdrop-50 text-gumdrop-600 text-xs font-bold uppercase tracking-wider mb-6 border border-gumdrop-100">
+                <i class="fa-solid fa-arrows-rotate fa-spin"></i> Sincronización con MyBusiness POS en Preparación
+            </div>
+
+            <h1 class="font-heading text-3xl md:text-4xl font-bold text-navy-900 mb-4">
+                Catálogo Digital en Línea — F1 Ayuda Informática
+            </h1>
+            <p class="text-slate-600 max-w-2xl mx-auto mb-10 leading-relaxed">
+                Este espacio está preparado para conectarse directamente con el inventario físico de <strong>Plaza Digital Local 57</strong>. Muy pronto podrás consultar existencias y precios en tiempo real de todas nuestras categorías:
+            </p>
+
+            <!-- Categorías preparadas para sincronizar con MyBusiness POS -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-left mb-10">
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                    <i class="fa-solid fa-cash-register text-marina-500 text-xl mb-2"></i>
+                    <h3 class="font-heading font-bold text-sm text-navy-900">Hardware POS</h3>
+                    <p class="text-xs text-slate-500 mt-1">Miniprinters, Lectores, Cajones y Licencias</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                    <i class="fa-solid fa-desktop text-gumdrop-500 text-xl mb-2"></i>
+                    <h3 class="font-heading font-bold text-sm text-navy-900">Equipos y Monitores</h3>
+                    <p class="text-xs text-slate-500 mt-1">Monitores LED, PCs, Reguladores y No-Break</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                    <i class="fa-solid fa-hard-drive text-marina-500 text-xl mb-2"></i>
+                    <h3 class="font-heading font-bold text-sm text-navy-900">Almacenamiento</h3>
+                    <p class="text-xs text-slate-500 mt-1">Discos SSD, HDD, Memorias USB y Micro SD</p>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                    <i class="fa-solid fa-network-wired text-gumdrop-500 text-xl mb-2"></i>
+                    <h3 class="font-heading font-bold text-sm text-navy-900">Redes y Periféricos</h3>
+                    <p class="text-xs text-slate-500 mt-1">Switches, Tarjetas Wi-Fi USB, Teclados y Mouses</p>
+                </div>
+            </div>
+
+            <div class="bg-navy-900 text-white rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="text-left">
+                    <h4 class="font-heading font-bold text-lg mb-1">¿Necesitas cotizar o apartar un producto hoy mismo?</h4>
+                    <p class="text-xs sm:text-sm text-slate-300">Contáctanos directamente a mostrador en Plaza Digital Local 57 y te confirmamos existencia al instante.</p>
+                </div>
+                <a href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20busco%20un%20producto%20de%20su%20tienda." target="_blank" class="shrink-0 bg-gumdrop-500 hover:bg-gumdrop-600 text-white px-6 py-3.5 rounded-xl font-heading font-semibold text-sm transition flex items-center gap-2 shadow-lg">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Pedir por WhatsApp
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Tienda -->
+    <footer class="bg-navy-950 text-slate-400 text-xs py-6 text-center border-t border-white/10">
+        <p>F1 Ayuda Informática • Plaza Digital Local 57, Av. Vasco Núñez de Balboa No. 24, Col. Hornos, Acapulco, Gro. • Tel: 744 536 3347 | 744 453 6620</p>
+    </footer>
+
+</body>
+</html>
