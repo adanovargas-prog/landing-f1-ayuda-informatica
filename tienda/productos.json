@@ -1,0 +1,953 @@
+{
+    "actualizadoEn":  "2026-12-16 07:53:58",
+    "total":  88,
+    "categorias":  [
+                       {
+                           "linea":  "USB",
+                           "nombre":  "MEMORIAS USB",
+                           "cantidad":  18
+                       },
+                       {
+                           "linea":  "ENERGIA",
+                           "nombre":  "ENERGIA",
+                           "cantidad":  12
+                       },
+                       {
+                           "linea":  "LIMP",
+                           "nombre":  "LIMPIEZA",
+                           "cantidad":  11
+                       },
+                       {
+                           "linea":  "MOUSES",
+                           "nombre":  "MOUSES",
+                           "cantidad":  11
+                       },
+                       {
+                           "linea":  "RED",
+                           "nombre":  "RED",
+                           "cantidad":  8
+                       },
+                       {
+                           "linea":  "AUDIO",
+                           "nombre":  "AUDIO",
+                           "cantidad":  7
+                       },
+                       {
+                           "linea":  "VIDEO",
+                           "nombre":  "VIDEO",
+                           "cantidad":  5
+                       },
+                       {
+                           "linea":  "PROTECCIÓN",
+                           "nombre":  "PROTECCION",
+                           "cantidad":  4
+                       },
+                       {
+                           "linea":  "TECLADO",
+                           "nombre":  "TECLADO",
+                           "cantidad":  3
+                       },
+                       {
+                           "linea":  "KITS",
+                           "nombre":  "KITS",
+                           "cantidad":  3
+                       },
+                       {
+                           "linea":  "VV",
+                           "nombre":  "VIDEO VIGILANCIA",
+                           "cantidad":  2
+                       },
+                       {
+                           "linea":  "ALMACENAMIENTO",
+                           "nombre":  "ALMACENAMIENTO",
+                           "cantidad":  2
+                       },
+                       {
+                           "linea":  "MANT",
+                           "nombre":  "MANTENIMIENTO",
+                           "cantidad":  2
+                       }
+                   ],
+    "productos":  [
+                      {
+                          "articulo":  "7503053078031",
+                          "descripcion":  "GABINETE PARA DISCO DURO 2.5 / COLOR NEGRO",
+                          "precio":  200,
+                          "existencia":  5,
+                          "linea":  "ALMACENAMIENTO",
+                          "lineaNombre":  "ALMACENAMIENTO",
+                          "marca":  "STYLOS",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7503053078048",
+                          "descripcion":  "GABINETE PARA DISCO DURO 2.5 / COLOR PLATA",
+                          "precio":  200,
+                          "existencia":  5,
+                          "linea":  "ALMACENAMIENTO",
+                          "lineaNombre":  "ALMACENAMIENTO",
+                          "marca":  "STYLOS",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "6969202212113",
+                          "descripcion":  "ADAPTADOR USB-C A JACK 3.5",
+                          "precio":  85,
+                          "existencia":  5,
+                          "linea":  "AUDIO",
+                          "lineaNombre":  "AUDIO",
+                          "marca":  "F1",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7502266672920",
+                          "descripcion":  "AUDIFONO MANOS LIBRES VORAGO AZUL",
+                          "precio":  70,
+                          "existencia":  5,
+                          "linea":  "AUDIO",
+                          "lineaNombre":  "AUDIO",
+                          "marca":  "VORAGO",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "JENQ00683",
+                          "descripcion":  "AUDIFONOS INALAMBRICOS / NEGROS",
+                          "precio":  250,
+                          "existencia":  5,
+                          "linea":  "AUDIO",
+                          "lineaNombre":  "AUDIO",
+                          "marca":  "UNA 1HORA",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7502262801249",
+                          "descripcion":  "AUDÍFONOS MANOS LIBRES NA-0320 JACK 3.5",
+                          "precio":  100,
+                          "existencia":  5,
+                          "linea":  "AUDIO",
+                          "lineaNombre":  "AUDIO",
+                          "marca":  "NACEB",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7502262801256",
+                          "descripcion":  "AUDÍFONOS MANOS LIBRES NA-0321 USB TIPO C",
+                          "precio":  150,
+                          "existencia":  5,
+                          "linea":  "AUDIO",
+                          "lineaNombre":  "AUDIO",
+                          "marca":  "NACEB",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7502266679486",
+                          "descripcion":  "BOCINA BLUETOOTH PARA EXTERIOR VORAGO",
+                          "precio":  400,
+                          "existencia":  5,
+                          "linea":  "AUDIO",
+                          "lineaNombre":  "AUDIO",
+                          "marca":  "VORAGO",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "615604113089",
+                          "descripcion":  "MINI BOCINA INALAMBRICA PORTATIL CON RGB",
+                          "precio":  250,
+                          "existencia":  5,
+                          "linea":  "AUDIO",
+                          "lineaNombre":  "AUDIO",
+                          "marca":  "PERFECT CHOICE",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "766623432528",
+                          "descripcion":  "BATERIA CMOS CR2032 3V MANHATTAN",
+                          "precio":  50,
+                          "existencia":  5,
+                          "linea":  "ENERGIA",
+                          "lineaNombre":  "ENERGIA",
+                          "marca":  "MANHATTAN",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "F10008",
+                          "descripcion":  "CABLE  DE ALIMENTACION / IEC C13 TRIPLE",
+                          "precio":  30,
+                          "existencia":  5,
+                          "linea":  "ENERGIA",
+                          "lineaNombre":  "ENERGIA",
+                          "marca":  "F1",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "F10010",
+                          "descripcion":  "CABLE  DE ALIMENTACION / IEC C5 TREBOL",
+                          "precio":  55,
+                          "existencia":  5,
+                          "linea":  "ENERGIA",
+                          "lineaNombre":  "ENERGIA",
+                          "marca":  "F1",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "F10009",
+                          "descripcion":  "CABLE  DE ALIMENTACION / IEC C7 DOBLE",
+                          "precio":  40,
+                          "existencia":  5,
+                          "linea":  "ENERGIA",
+                          "lineaNombre":  "ENERGIA",
+                          "marca":  "F1",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "UPHV88821",
+                          "descripcion":  "CARGADOR COMPLETO PARA AUTO TIPO C",
+                          "precio":  150,
+                          "existencia":  5,
+                          "linea":  "ENERGIA",
+                          "lineaNombre":  "ENERGIA",
+                          "marca":  "UNA 1HORA",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "TSZG24206",
+                          "descripcion":  "CARGADOR DE CARGA RAPIDA / DE C a C / 30W / BLANCO",
+                          "precio":  150,
+                          "existencia":  5,
+                          "linea":  "ENERGIA",
+                          "lineaNombre":  "ENERGIA",
+                          "marca":  "UNA 1HORA",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "AUSC54499",
+                          "descripcion":  "CARGADOR DE CARGA RAPIDA PARA IPONE/ DE C a IP / BLANCO / 30W",
+                          "precio":  180,
+                          "existencia":  5,
+                          "linea":  "ENERGIA",
+                          "lineaNombre":  "ENERGIA",
+                          "marca":  "UNA 1HORA",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7503022355354",
+                          "descripcion":  "CARGADOR DE PARED VORAGO 20W",
+                          "precio":  180,
+                          "existencia":  5,
+                          "linea":  "ENERGIA",
+                          "lineaNombre":  "ENERGIA",
+                          "marca":  "VORAGO",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "JUHT99231",
+                          "descripcion":  "CARGADOR TIPO C a C CARGA RAPIDA 30W NEGRO",
+                          "precio":  150,
+                          "existencia":  5,
+                          "linea":  "ENERGIA",
+                          "lineaNombre":  "ENERGIA",
+                          "marca":  "UNA 1HORA",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "JOZI54512",
+                          "descripcion":  "CARGADOR TURBO / DOBLE PUERTO C / 45W / NEGRO",
+                          "precio":  270,
+                          "existencia":  5,
+                          "linea":  "ENERGIA",
+                          "lineaNombre":  "ENERGIA",
+                          "marca":  "UNA 1HORA",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7503053078246",
+                          "descripcion":  "FUENTE DE PODER STILOS 500W",
+                          "precio":  350,
+                          "existencia":  5,
+                          "linea":  "ENERGIA",
+                          "lineaNombre":  "ENERGIA",
+                          "marca":  "STYLOS",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "TSJN43880",
+                          "descripcion":  "POWER BANK 20,000 MAH /10.5W",
+                          "precio":  350,
+                          "existencia":  5,
+                          "linea":  "ENERGIA",
+                          "lineaNombre":  "ENERGIA",
+                          "marca":  "UNA 1HORA",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7506215928984",
+                          "descripcion":  "KIT DE TECLADO Y MOUSE ACTECK ALAMBRICO",
+                          "precio":  200,
+                          "existencia":  5,
+                          "linea":  "KITS",
+                          "lineaNombre":  "KITS",
+                          "marca":  "ACTECK",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7503030903240",
+                          "descripcion":  "KIT DE TECLADO Y MOUSE ALAMBRICO ERGONOMICO",
+                          "precio":  350,
+                          "existencia":  5,
+                          "linea":  "KITS",
+                          "lineaNombre":  "KITS",
+                          "marca":  "STYLOS",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7502262807739",
+                          "descripcion":  "KIT DE TECLADO Y MOUSE GAMER NA-0911",
+                          "precio":  480,
+                          "existencia":  5,
+                          "linea":  "KITS",
+                          "lineaNombre":  "KITS",
+                          "marca":  "NACEB",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "615604030348",
+                          "descripcion":  "AIRE COMPRIMIDO DE 374ML PERFECT",
+                          "precio":  140,
+                          "existencia":  5,
+                          "linea":  "LIMP",
+                          "lineaNombre":  "LIMPIEZA",
+                          "marca":  "PERFECT CHOICE",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7503002196632",
+                          "descripcion":  "AIRE COMPRIMIDO SILIMEX SILIMEX 660ML",
+                          "precio":  260,
+                          "existencia":  5,
+                          "linea":  "LIMP",
+                          "lineaNombre":  "LIMPIEZA",
+                          "marca":  "SILIMEX",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "615604113089615604034094",
+                          "descripcion":  "ALCOHOL ISOPROPILICO  1LT PERFECT",
+                          "precio":  150,
+                          "existencia":  5,
+                          "linea":  "LIMP",
+                          "lineaNombre":  "LIMPIEZA",
+                          "marca":  "PERFECT CHOICE",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "615604034094",
+                          "descripcion":  "ALCOHOL ISOPROPILICO  1LT PERFECT",
+                          "precio":  150,
+                          "existencia":  5,
+                          "linea":  "LIMP",
+                          "lineaNombre":  "LIMPIEZA",
+                          "marca":  "PERFECT CHOICE",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "615604034087",
+                          "descripcion":  "ALCOHOL ISOPROPILICO  250 ML PERFECT",
+                          "precio":  80,
+                          "existencia":  5,
+                          "linea":  "LIMP",
+                          "lineaNombre":  "LIMPIEZA",
+                          "marca":  "PERFECT CHOICE",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7503002196908",
+                          "descripcion":  "ALCOHOL ISOPROPILICO 250ML SILIMEX 99.7%",
+                          "precio":  100,
+                          "existencia":  5,
+                          "linea":  "LIMP",
+                          "lineaNombre":  "LIMPIEZA",
+                          "marca":  "SILIMEX",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7503002196502",
+                          "descripcion":  "ALCOHOL ISOPROPILICO SILIMEX 1LT 99.7% PURESA",
+                          "precio":  280,
+                          "existencia":  5,
+                          "linea":  "LIMP",
+                          "lineaNombre":  "LIMPIEZA",
+                          "marca":  "SILIMEX",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7503002196519",
+                          "descripcion":  "ALCOHOL ISOPROPILICO SILIMEX 500 ML  99.7% PURESA",
+                          "precio":  160,
+                          "existencia":  5,
+                          "linea":  "LIMP",
+                          "lineaNombre":  "LIMPIEZA",
+                          "marca":  "SILIMEX",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "615604030089",
+                          "descripcion":  "ESPUMA LIMPIADORA 432 ML PERFECT",
+                          "precio":  120,
+                          "existencia":  5,
+                          "linea":  "LIMP",
+                          "lineaNombre":  "LIMPIEZA",
+                          "marca":  "PERFECT CHOICE",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7503018454139",
+                          "descripcion":  "ESPUMA LIMPIADORA AMER SILIMEX 300ML",
+                          "precio":  150,
+                          "existencia":  5,
+                          "linea":  "LIMP",
+                          "lineaNombre":  "LIMPIEZA",
+                          "marca":  "SILIMEX",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7502262800068",
+                          "descripcion":  "KIT DELIMPIEZA PARA PANTALLA",
+                          "precio":  100,
+                          "existencia":  5,
+                          "linea":  "LIMP",
+                          "lineaNombre":  "LIMPIEZA",
+                          "marca":  "NACEB",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7503027308232",
+                          "descripcion":  "PASTA TERMICA 1.5G BRobotix",
+                          "precio":  80,
+                          "existencia":  5,
+                          "linea":  "MANT",
+                          "lineaNombre":  "MANTENIMIENTO",
+                          "marca":  "BROBOTIX",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "766623701662",
+                          "descripcion":  "PASTA TERMICA 1.5G MANHATTAN",
+                          "precio":  100,
+                          "existencia":  5,
+                          "linea":  "MANT",
+                          "lineaNombre":  "MANTENIMIENTO",
+                          "marca":  "MANHATTAN",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "615604045281",
+                          "descripcion":  "MINI RATON RECARGABLE CONEXION DUAL  COLOR ROSA",
+                          "precio":  380,
+                          "existencia":  5,
+                          "linea":  "MOUSES",
+                          "lineaNombre":  "MOUSES",
+                          "marca":  "PERFECT CHOICE",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7506215928830",
+                          "descripcion":  "MOUSE ALAMBRICO ACTECK NEGRO MA210",
+                          "precio":  95,
+                          "existencia":  5,
+                          "linea":  "MOUSES",
+                          "lineaNombre":  "MOUSES",
+                          "marca":  "ACTECK",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7503030903356",
+                          "descripcion":  "MOUSE ALAMBRICO STYLOS STPMOA7B",
+                          "precio":  100,
+                          "existencia":  5,
+                          "linea":  "MOUSES",
+                          "lineaNombre":  "MOUSES",
+                          "marca":  "STYLOS",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "097855200648",
+                          "descripcion":  "MOUSE BLUETOOTH LOGI M196 GRIS OSCURO",
+                          "precio":  250,
+                          "existencia":  5,
+                          "linea":  "MOUSES",
+                          "lineaNombre":  "MOUSES",
+                          "marca":  "LOGITECH",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7503046942660",
+                          "descripcion":  "MOUSE GAMAR XZ-401 COLOR NARANJA",
+                          "precio":  250,
+                          "existencia":  5,
+                          "linea":  "MOUSES",
+                          "lineaNombre":  "MOUSES",
+                          "marca":  "XZEAL",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "F10007",
+                          "descripcion":  "MOUSE GENERICO ALAMBRICO",
+                          "precio":  55,
+                          "existencia":  5,
+                          "linea":  "MOUSES",
+                          "lineaNombre":  "MOUSES",
+                          "marca":  "F1",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7506215945714",
+                          "descripcion":  "MOUSE INALAMBRICO TRANSPARENTE COLOR AZUL",
+                          "precio":  180,
+                          "existencia":  5,
+                          "linea":  "MOUSES",
+                          "lineaNombre":  "MOUSES",
+                          "marca":  "ACTECK",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7506215945684",
+                          "descripcion":  "MOUSE INALAMBRICO TRANSPARENTE COLOR NEGRO",
+                          "precio":  180,
+                          "existencia":  5,
+                          "linea":  "MOUSES",
+                          "lineaNombre":  "MOUSES",
+                          "marca":  "ACTECK",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7506215945707",
+                          "descripcion":  "MOUSE INALAMBRICO TRANSPARENTE COLOR VERDE",
+                          "precio":  180,
+                          "existencia":  5,
+                          "linea":  "MOUSES",
+                          "lineaNombre":  "MOUSES",
+                          "marca":  "ACTECK",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7502262808736",
+                          "descripcion":  "MOUSE ROJO NACEB NA-0115R",
+                          "precio":  100,
+                          "existencia":  5,
+                          "linea":  "MOUSES",
+                          "lineaNombre":  "MOUSES",
+                          "marca":  "NACEB",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7503044580772",
+                          "descripcion":  "MOUSE VORAGO START THE GAME RGB MO-505",
+                          "precio":  300,
+                          "existencia":  5,
+                          "linea":  "MOUSES",
+                          "lineaNombre":  "MOUSES",
+                          "marca":  "VORAGO",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7503027963776",
+                          "descripcion":  "MALETIN PARA LAPTOP 15.6 PULGADAS",
+                          "precio":  220,
+                          "existencia":  5,
+                          "linea":  "PROTECCIÓN",
+                          "lineaNombre":  "PROTECCION",
+                          "marca":  "F1",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7500896000830",
+                          "descripcion":  "MOCHILA  15 PULGADAS",
+                          "precio":  380,
+                          "existencia":  5,
+                          "linea":  "PROTECCIÓN",
+                          "lineaNombre":  "PROTECCION",
+                          "marca":  "SYS",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7502262802727",
+                          "descripcion":  "MOUSE PAD GAMER NACEB 61 X 31 CM / 3MM DE GROSOR",
+                          "precio":  200,
+                          "existencia":  5,
+                          "linea":  "PROTECCIÓN",
+                          "lineaNombre":  "PROTECCION",
+                          "marca":  "SYS",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7502262807456",
+                          "descripcion":  "MOUSE PAD GAMING NACEB 30 X 23.8 CM",
+                          "precio":  130,
+                          "existencia":  5,
+                          "linea":  "PROTECCIÓN",
+                          "lineaNombre":  "PROTECCION",
+                          "marca":  "NACEB",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "6935364050719",
+                          "descripcion":  "ADAPTADOR USB NANO TP-LINK WIFI N150",
+                          "precio":  200,
+                          "existencia":  5,
+                          "linea":  "RED",
+                          "lineaNombre":  "RED",
+                          "marca":  "TP-LINK",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7502262802895",
+                          "descripcion":  "ANTENA INALAMBRICA USB",
+                          "precio":  250,
+                          "existencia":  5,
+                          "linea":  "RED",
+                          "lineaNombre":  "RED",
+                          "marca":  "NACEB",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "F10001",
+                          "descripcion":  "CABLE DE RED UTP CAT 6 100% COBRE INTERIOR  X MTS",
+                          "precio":  13,
+                          "existencia":  5,
+                          "linea":  "RED",
+                          "lineaNombre":  "RED",
+                          "marca":  "SYS",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "F10004",
+                          "descripcion":  "PAQ 6 CONECTORES RJ45 CAT 6",
+                          "precio":  50,
+                          "existencia":  5,
+                          "linea":  "RED",
+                          "lineaNombre":  "RED",
+                          "marca":  "F1",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "6976915001484",
+                          "descripcion":  "PUNTO DE ACCESO RUIJIE RG-RAP3PRO",
+                          "precio":  6200,
+                          "existencia":  5,
+                          "linea":  "RED",
+                          "lineaNombre":  "RED",
+                          "marca":  "RUIJIE",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "6939554907715",
+                          "descripcion":  "ROUTER DAHUA DH-N3",
+                          "precio":  380,
+                          "existencia":  5,
+                          "linea":  "RED",
+                          "lineaNombre":  "RED",
+                          "marca":  "DAHUA",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "845973020828",
+                          "descripcion":  "SWICH DE 24 PUERTOS NO ADMINISTRABLE TL-SF1024D",
+                          "precio":  1000,
+                          "existencia":  5,
+                          "linea":  "RED",
+                          "lineaNombre":  "RED",
+                          "marca":  "TP-LINK",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "TL-SF1008D",
+                          "descripcion":  "SWICH DE SOBRE MESA / 8 PUERTOS / 10 SOBRE 100",
+                          "precio":  350,
+                          "existencia":  5,
+                          "linea":  "RED",
+                          "lineaNombre":  "RED",
+                          "marca":  "TP-LINK",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "615604201038",
+                          "descripcion":  "TECLADO ALÁMBRICO ANTIDERRAPANTE",
+                          "precio":  150,
+                          "existencia":  5,
+                          "linea":  "TECLADO",
+                          "lineaNombre":  "TECLADO",
+                          "marca":  "PERFECT CHOICE",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7506215928946",
+                          "descripcion":  "TECLADO ESTANDAR ACTECK ALAMBRICO USB",
+                          "precio":  130,
+                          "existencia":  5,
+                          "linea":  "TECLADO",
+                          "lineaNombre":  "TECLADO",
+                          "marca":  "ACTECK",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7502262801423",
+                          "descripcion":  "TECLADO METALICO GAMING RGB NA-0966",
+                          "precio":  320,
+                          "existencia":  5,
+                          "linea":  "TECLADO",
+                          "lineaNombre":  "TECLADO",
+                          "marca":  "NACEB",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7503028558599",
+                          "descripcion":  "ADAPTADOR DE C A USB",
+                          "precio":  140,
+                          "existencia":  5,
+                          "linea":  "USB",
+                          "lineaNombre":  "MEMORIAS USB",
+                          "marca":  "BROBOTIX",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "766623342650",
+                          "descripcion":  "CABLE USB A - B 1.8MTS",
+                          "precio":  50,
+                          "existencia":  5,
+                          "linea":  "USB",
+                          "lineaNombre":  "MEMORIAS USB",
+                          "marca":  "MANHATTAN",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7503028308101",
+                          "descripcion":  "CABLE USB A - B 4.5 MTS",
+                          "precio":  120,
+                          "existencia":  5,
+                          "linea":  "USB",
+                          "lineaNombre":  "MEMORIAS USB",
+                          "marca":  "BROBOTIX",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "F10006",
+                          "descripcion":  "HUB USB DE 4 PUERTOS 3.0 GENERICO",
+                          "precio":  90,
+                          "existencia":  5,
+                          "linea":  "USB",
+                          "lineaNombre":  "MEMORIAS USB",
+                          "marca":  "F1",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "11580548",
+                          "descripcion":  "MEMORIA USB 16 GB BLANCO / AZUL",
+                          "precio":  100,
+                          "existencia":  5,
+                          "linea":  "USB",
+                          "lineaNombre":  "MEMORIAS USB",
+                          "marca":  "ADATA",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7506215946209",
+                          "descripcion":  "MEMORIA USB 16G / METALICA",
+                          "precio":  90,
+                          "existencia":  5,
+                          "linea":  "USB",
+                          "lineaNombre":  "MEMORIAS USB",
+                          "marca":  "ACTECK",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7503024582383",
+                          "descripcion":  "MEMORIA USB 16GB STYLOS METALICA",
+                          "precio":  80,
+                          "existencia":  5,
+                          "linea":  "USB",
+                          "lineaNombre":  "MEMORIAS USB",
+                          "marca":  "STYLOS",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7503027017516",
+                          "descripcion":  "MEMORIA USB 32 GB METALICA / MINI",
+                          "precio":  120,
+                          "existencia":  5,
+                          "linea":  "USB",
+                          "lineaNombre":  "MEMORIAS USB",
+                          "marca":  "STYLOS",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "11480065",
+                          "descripcion":  "MEMORIA USB 32 GB MORADA",
+                          "precio":  150,
+                          "existencia":  5,
+                          "linea":  "USB",
+                          "lineaNombre":  "MEMORIAS USB",
+                          "marca":  "ADATA",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "11580551",
+                          "descripcion":  "MEMORIA USB 32 GB NEGRA / ROJA",
+                          "precio":  140,
+                          "existencia":  5,
+                          "linea":  "USB",
+                          "lineaNombre":  "MEMORIAS USB",
+                          "marca":  "ADATA",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "11780636",
+                          "descripcion":  "MEMORIA USB 32 GB ROJA",
+                          "precio":  160,
+                          "existencia":  5,
+                          "linea":  "USB",
+                          "lineaNombre":  "MEMORIAS USB",
+                          "marca":  "ADATA",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "6939554946738",
+                          "descripcion":  "MEMORIA USB 64 GB DAHUA",
+                          "precio":  120,
+                          "existencia":  5,
+                          "linea":  "USB",
+                          "lineaNombre":  "MEMORIAS USB",
+                          "marca":  "DAHUA",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "740617348651",
+                          "descripcion":  "MEMORIA USB 64 GB KINGSTON NEGRA",
+                          "precio":  190,
+                          "existencia":  5,
+                          "linea":  "USB",
+                          "lineaNombre":  "MEMORIAS USB",
+                          "marca":  "KINGSTON",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "740617326260",
+                          "descripcion":  "MEMORIA USB 64 GB KINGSTON NEGRA / AZUL 3.2",
+                          "precio":  200,
+                          "existencia":  5,
+                          "linea":  "USB",
+                          "lineaNombre":  "MEMORIAS USB",
+                          "marca":  "KINGSTON",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "11780582",
+                          "descripcion":  "MEMORIA USB 64 GB NEGRA",
+                          "precio":  220,
+                          "existencia":  5,
+                          "linea":  "USB",
+                          "lineaNombre":  "MEMORIAS USB",
+                          "marca":  "ADATA",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7503024582376",
+                          "descripcion":  "MEMORIA USB 8GB METALICA",
+                          "precio":  70,
+                          "existencia":  5,
+                          "linea":  "USB",
+                          "lineaNombre":  "MEMORIAS USB",
+                          "marca":  "STYLOS",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "7503024582390",
+                          "descripcion":  "MEMORIA USB DE 32 GB METALICA",
+                          "precio":  95,
+                          "existencia":  5,
+                          "linea":  "USB",
+                          "lineaNombre":  "MEMORIAS USB",
+                          "marca":  "STYLOS",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "4713435796849",
+                          "descripcion":  "MICRO SD DE 64GB ADATA",
+                          "precio":  260,
+                          "existencia":  5,
+                          "linea":  "USB",
+                          "lineaNombre":  "MEMORIAS USB",
+                          "marca":  "ADATA",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "766623306119",
+                          "descripcion":  "CABLE HDMI 4K MANHATTAN 1.8MTS",
+                          "precio":  90,
+                          "existencia":  5,
+                          "linea":  "VIDEO",
+                          "lineaNombre":  "VIDEO",
+                          "marca":  "MANHATTAN",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "766623306126",
+                          "descripcion":  "CABLE HDMI 4K MANHATTAN 3 MTS",
+                          "precio":  130,
+                          "existencia":  5,
+                          "linea":  "VIDEO",
+                          "lineaNombre":  "VIDEO",
+                          "marca":  "MANHATTAN",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "766623306133",
+                          "descripcion":  "CABLE HDMI 4K MANHATTAN 5 MTS",
+                          "precio":  210,
+                          "existencia":  5,
+                          "linea":  "VIDEO",
+                          "lineaNombre":  "VIDEO",
+                          "marca":  "MANHATTAN",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "766623311731",
+                          "descripcion":  "CABLE VGA MACHO A MACHO 1.8MTS MANHATTAN",
+                          "precio":  150,
+                          "existencia":  5,
+                          "linea":  "VIDEO",
+                          "lineaNombre":  "VIDEO",
+                          "marca":  "MANHATTAN",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "F10011",
+                          "descripcion":  "SOPORTE PARA TV 32 A 55 PULGADAS",
+                          "precio":  300,
+                          "existencia":  5,
+                          "linea":  "VIDEO",
+                          "lineaNombre":  "VIDEO",
+                          "marca":  "F1",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "6923172575791",
+                          "descripcion":  "DASH CAM DAHUA S8 DUAL",
+                          "precio":  2200,
+                          "existencia":  5,
+                          "linea":  "VV",
+                          "lineaNombre":  "VIDEO VIGILANCIA",
+                          "marca":  "DAHUA",
+                          "imagen":  null
+                      },
+                      {
+                          "articulo":  "DH-PFM800-E",
+                          "descripcion":  "VIDEO BALUN DAHUA",
+                          "precio":  55,
+                          "existencia":  5,
+                          "linea":  "VV",
+                          "lineaNombre":  "VIDEO VIGILANCIA",
+                          "marca":  "DAHUA",
+                          "imagen":  null
+                      }
+                  ]
+}

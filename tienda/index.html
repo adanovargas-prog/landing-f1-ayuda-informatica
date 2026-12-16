@@ -7,7 +7,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script>
         tailwind.config = {
@@ -22,13 +22,13 @@
                             50: '#f2f7fd',
                             100: '#e3effa',
                             500: '#4F84C4',
-                            600: '#3b6ba8',
+                            600: '#3B6BA8',
                         },
                         gumdrop: {
                             50: '#effaf6',
                             100: '#d8f3e9',
                             500: '#2EA785',
-                            600: '#21876b',
+                            600: '#21876B',
                         },
                         navy: {
                             800: '#132038',
@@ -44,8 +44,8 @@
 <body class="font-sans bg-slate-50 text-slate-700 min-h-screen flex flex-col justify-between">
 
     <!-- Header Tienda -->
-    <header class="bg-navy-900 text-white border-b border-white/10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+    <header class="bg-navy-900 text-white border-b border-white/10 sticky top-0 z-40 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
             <a href="../index.html" class="flex items-center gap-3">
                 <img src="../logo-f1-ayuda.jpg" alt="F1 Ayuda Informática" class="w-11 h-11 rounded-xl object-cover border border-gumdrop-500 bg-white p-0.5">
                 <div>
@@ -53,66 +53,330 @@
                     <span class="text-xs text-gumdrop-500 font-semibold">TIENDA EN LÍNEA • CATÁLOGO POS</span>
                 </div>
             </a>
-            <a href="../index.html" class="text-xs sm:text-sm font-semibold bg-white/10 hover:bg-white/15 px-4 py-2.5 rounded-xl transition flex items-center gap-2">
-                <i class="fa-solid fa-arrow-left"></i> Volver a Inicio
-            </a>
-        </div>
-    </header>
-
-    <!-- Contenido Preparativo de la Tienda -->
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div class="bg-white rounded-3xl p-8 md:p-12 border border-slate-200 shadow-sm text-center max-w-4xl mx-auto">
-            <div class="inline-flex items-center gap-2 py-1.5 px-4 rounded-full bg-gumdrop-50 text-gumdrop-600 text-xs font-bold uppercase tracking-wider mb-6 border border-gumdrop-100">
-                <i class="fa-solid fa-arrows-rotate fa-spin"></i> Sincronización con MyBusiness POS en Preparación
-            </div>
-
-            <h1 class="font-heading text-3xl md:text-4xl font-bold text-navy-900 mb-4">
-                Catálogo Digital en Línea — F1 Ayuda Informática
-            </h1>
-            <p class="text-slate-600 max-w-2xl mx-auto mb-10 leading-relaxed">
-                Este espacio está preparado para conectarse directamente con el inventario físico de <strong>Plaza Digital Local 57</strong>. Muy pronto podrás consultar existencias y precios en tiempo real de todas nuestras categorías:
-            </p>
-
-            <!-- Categorías preparadas para sincronizar con MyBusiness POS -->
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-left mb-10">
-                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-                    <i class="fa-solid fa-cash-register text-marina-500 text-xl mb-2"></i>
-                    <h3 class="font-heading font-bold text-sm text-navy-900">Hardware POS</h3>
-                    <p class="text-xs text-slate-500 mt-1">Miniprinters, Lectores, Cajones y Licencias</p>
-                </div>
-                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-                    <i class="fa-solid fa-desktop text-gumdrop-500 text-xl mb-2"></i>
-                    <h3 class="font-heading font-bold text-sm text-navy-900">Equipos y Monitores</h3>
-                    <p class="text-xs text-slate-500 mt-1">Monitores LED, PCs, Reguladores y No-Break</p>
-                </div>
-                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-                    <i class="fa-solid fa-hard-drive text-marina-500 text-xl mb-2"></i>
-                    <h3 class="font-heading font-bold text-sm text-navy-900">Almacenamiento</h3>
-                    <p class="text-xs text-slate-500 mt-1">Discos SSD, HDD, Memorias USB y Micro SD</p>
-                </div>
-                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-                    <i class="fa-solid fa-network-wired text-gumdrop-500 text-xl mb-2"></i>
-                    <h3 class="font-heading font-bold text-sm text-navy-900">Redes y Periféricos</h3>
-                    <p class="text-xs text-slate-500 mt-1">Switches, Tarjetas Wi-Fi USB, Teclados y Mouses</p>
-                </div>
-            </div>
-
-            <div class="bg-navy-900 text-white rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
-                <div class="text-left">
-                    <h4 class="font-heading font-bold text-lg mb-1">¿Necesitas cotizar o apartar un producto hoy mismo?</h4>
-                    <p class="text-xs sm:text-sm text-slate-300">Contáctanos directamente a mostrador en Plaza Digital Local 57 y te confirmamos existencia al instante.</p>
-                </div>
-                <a href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20busco%20un%20producto%20de%20su%20tienda." target="_blank" class="shrink-0 bg-gumdrop-500 hover:bg-gumdrop-600 text-white px-6 py-3.5 rounded-xl font-heading font-semibold text-sm transition flex items-center gap-2 shadow-lg">
-                    <i class="fa-brands fa-whatsapp text-lg"></i> Pedir por WhatsApp
+            <div class="flex items-center gap-3">
+                <span id="sync-badge" class="hidden md:inline-flex items-center gap-2 text-xs bg-navy-800 border border-white/10 text-slate-300 px-3 py-1.5 rounded-full">
+                    <span class="w-2 h-2 rounded-full bg-gumdrop-500 animate-pulse"></span>
+                    <span id="sync-status-text">Cargando catálogo...</span>
+                </span>
+                <a href="../index.html" class="text-xs sm:text-sm font-semibold bg-white/10 hover:bg-white/15 px-4 py-2.5 rounded-xl transition flex items-center gap-2">
+                    <i class="fa-solid fa-arrow-left"></i> Volver a Inicio
                 </a>
             </div>
         </div>
+    </header>
+
+    <!-- Hero / Buscador del Catálogo -->
+    <section class="bg-navy-900 text-white pt-10 pb-12 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+                <div>
+                    <div class="inline-flex items-center gap-2 py-1 px-3 rounded-full bg-gumdrop-500/15 text-gumdrop-500 text-xs font-semibold uppercase tracking-wider mb-3 border border-gumdrop-500/30">
+                        <i class="fa-solid fa-arrows-rotate"></i> Existencias Sincronizadas con Mostrador
+                    </div>
+                    <h1 class="font-heading text-3xl md:text-4xl font-extrabold tracking-tight">
+                        Catálogo de Productos Disponibles
+                    </h1>
+                    <p class="text-slate-300 mt-2 max-w-2xl text-sm md:text-base">
+                        Consulta precios y disponibilidad real en <strong>Plaza Digital Local 57</strong>. Pide o aparta cualquier artículo directo por WhatsApp.
+                    </p>
+                </div>
+
+                <!-- Buscador y Orden -->
+                <div class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto">
+                    <div class="relative flex-1 sm:w-80">
+                        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
+                        <input
+                            id="search-input"
+                            type="text"
+                            placeholder="Buscar producto, marca o código..."
+                            class="w-full pl-10 pr-4 py-3 rounded-xl bg-navy-800 border border-white/15 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-marina-500 focus:ring-1 focus:ring-marina-500"
+                        >
+                    </div>
+                    <select
+                        id="sort-select"
+                        class="px-4 py-3 rounded-xl bg-navy-800 border border-white/15 text-white text-sm focus:outline-none focus:border-marina-500"
+                    >
+                        <option value="default">Orden: Categoría</option>
+                        <option value="price-asc">Precio: Menor a Mayor</option>
+                        <option value="price-desc">Precio: Mayor a Menor</option>
+                        <option value="name-asc">Nombre: A - Z</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Filtros por Categoría -->
+            <div id="category-filters" class="flex flex-wrap gap-2 mt-7">
+                <!-- Se llena dinámicamente desde productos.json -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo Principal -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 w-full flex-1">
+        <div class="flex items-center justify-between mb-6 text-sm text-slate-500">
+            <span id="results-count">Cargando productos...</span>
+            <span id="last-updated-mobile" class="text-xs"></span>
+        </div>
+
+        <!-- Grid de Productos -->
+        <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+            <!-- Tarjetas generadas dinámicamente -->
+        </div>
+
+        <!-- Estado vacío -->
+        <div id="empty-state" class="hidden bg-white rounded-3xl p-12 border border-slate-200 text-center max-w-xl mx-auto my-8">
+            <div class="w-16 h-16 rounded-2xl bg-marina-50 text-marina-500 flex items-center justify-center mx-auto mb-4 text-2xl">
+                <i class="fa-solid fa-box-open"></i>
+            </div>
+            <h3 class="font-heading text-xl font-bold text-navy-900 mb-2">No encontramos coincidencias</h3>
+            <p class="text-sm text-slate-500 mb-6">Prueba con otra palabra clave o selecciona otra categoría. También puedes preguntarnos directo por WhatsApp si buscas algo especial.</p>
+            <button id="reset-filters-btn" class="bg-marina-500 hover:bg-marina-600 text-white font-heading font-semibold text-sm px-6 py-3 rounded-xl transition">
+                Ver todo el catálogo
+            </button>
+        </div>
+
+        <!-- Sección Exclusiva de Servicios Técnicos (F1 Servicios) -->
+        <section id="servicios-f1" class="mt-16 bg-navy-900 text-white rounded-3xl p-8 md:p-10 border border-white/10 shadow-lg">
+            <div class="grid lg:grid-cols-3 gap-8 items-center">
+                <div class="lg:col-span-2">
+                    <div class="inline-flex items-center gap-2 py-1 px-3 rounded-full bg-marina-500/20 text-marina-100 text-xs font-semibold uppercase tracking-wider mb-3 border border-marina-500/30">
+                        <i class="fa-solid fa-screwdriver-wrench text-gumdrop-500"></i> Línea F1 Servicios • Atención Personalizada
+                    </div>
+                    <h2 class="font-heading text-2xl md:text-3xl font-bold mb-3">
+                        ¿Necesitas Mantenimiento, Instalación o Reparación?
+                    </h2>
+                    <p class="text-slate-300 text-sm md:text-base leading-relaxed mb-6">
+                        Los servicios técnicos no manejan inventario fijo porque cada equipo o instalación requiere diagnóstico. Contáctanos para darte una cotización exacta según lo que necesites:
+                    </p>
+                    <div class="grid sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+                        <div class="bg-navy-800 border border-white/10 rounded-2xl p-4">
+                            <i class="fa-solid fa-laptop-medical text-gumdrop-500 text-lg mb-2 block"></i>
+                            <strong class="font-heading block text-white">Mantenimientos</strong>
+                            <span class="text-slate-400 text-xs">Preventivo y correctivo de PCs y laptops.</span>
+                        </div>
+                        <div class="bg-navy-800 border border-white/10 rounded-2xl p-4">
+                            <i class="fa-solid fa-network-wired text-marina-500 text-lg mb-2 block"></i>
+                            <strong class="font-heading block text-white">Instalaciones</strong>
+                            <span class="text-slate-400 text-xs">Puntos de venta, redes y videovigilancia.</span>
+                        </div>
+                        <div class="bg-navy-800 border border-white/10 rounded-2xl p-4">
+                            <i class="fa-solid fa-microchip text-gumdrop-500 text-lg mb-2 block"></i>
+                            <strong class="font-heading block text-white">Reparaciones</strong>
+                            <span class="text-slate-400 text-xs">Diagnóstico en taller y cambio de piezas.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-navy-800 border border-white/10 rounded-2xl p-6 text-center">
+                    <p class="text-xs uppercase tracking-wider text-gumdrop-500 font-bold mb-2">Atención Directa</p>
+                    <h3 class="font-heading text-lg font-bold mb-2">Cotiza tu servicio hoy</h3>
+                    <p class="text-xs text-slate-300 mb-5">Escríbenos por WhatsApp, cuéntanos tu problema o proyecto y te respondemos a la brevedad.</p>
+                    <a
+                        href="https://wa.me/527445363347?text=Hola%20F1%20Ayuda%20Inform%C3%A1tica,%20me%20interesa%20cotizar%20un%20servicio%20(mantenimiento%20/%20instalaci%C3%B3n%20/%20reparaci%C3%B3n)."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="w-full bg-gumdrop-500 hover:bg-gumdrop-600 text-white font-heading font-semibold text-sm px-6 py-3.5 rounded-xl transition flex items-center justify-center gap-2 shadow-lg"
+                    >
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Cotizar Servicio por WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
     </main>
 
     <!-- Footer Tienda -->
-    <footer class="bg-navy-950 text-slate-400 text-xs py-6 text-center border-t border-white/10">
+    <footer class="bg-navy-950 text-slate-400 text-xs py-6 text-center border-t border-white/10 mt-10">
         <p>F1 Ayuda Informática • Plaza Digital Local 57, Av. Vasco Núñez de Balboa No. 24, Col. Hornos, Acapulco, Gro. • Tel: 744 536 3347 | 744 453 6620</p>
     </footer>
 
+    <script>
+        const WHATSAPP_NUMBER = '527445363347';
+
+        const LINEA_ICONS = {
+            'USB': 'fa-brands fa-usb',
+            'ALMACENAMIENTO': 'fa-solid fa-hard-drive',
+            'ENERGIA': 'fa-solid fa-bolt',
+            'LIMP': 'fa-solid fa-spray-can-sparkles',
+            'MOUSES': 'fa-solid fa-computer-mouse',
+            'TECLADO': 'fa-solid fa-keyboard',
+            'RED': 'fa-solid fa-network-wired',
+            'AUDIO': 'fa-solid fa-headphones',
+            'VIDEO': 'fa-solid fa-display',
+            'VV': 'fa-solid fa-video',
+            'PROTECCIÓN': 'fa-solid fa-shield-halved',
+            'KITS': 'fa-solid fa-box-open',
+            'MANT': 'fa-solid fa-microchip'
+        };
+
+        let allProducts = [];
+        let categories = [];
+        let activeCategory = 'ALL';
+
+        const gridEl = document.getElementById('products-grid');
+        const emptyEl = document.getElementById('empty-state');
+        const filtersEl = document.getElementById('category-filters');
+        const resultsCountEl = document.getElementById('results-count');
+        const searchInput = document.getElementById('search-input');
+        const sortSelect = document.getElementById('sort-select');
+        const syncStatusEl = document.getElementById('sync-status-text');
+        const lastUpdatedMobileEl = document.getElementById('last-updated-mobile');
+
+        function formatPrice(value) {
+            return new Intl.NumberFormat('es-MX', {
+                style: 'currency',
+                currency: 'MXN',
+                minimumFractionDigits: 2
+            }).format(value);
+        }
+
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text || '';
+            return div.innerHTML;
+        }
+
+        function getCategoryIcon(linea) {
+            return LINEA_ICONS[linea] || 'fa-solid fa-microchip';
+        }
+
+        function renderCategoryFilters() {
+            const total = allProducts.length;
+            let html = `
+                <button data-cat="ALL" class="cat-btn px-4 py-2 rounded-xl text-xs font-heading font-semibold transition ${activeCategory === 'ALL' ? 'bg-gumdrop-500 text-white shadow' : 'bg-navy-800 text-slate-300 hover:bg-white/10 border border-white/10'}">
+                    Todas (${total})
+                </button>
+            `;
+
+            categories.forEach(cat => {
+                const isActive = activeCategory === cat.linea;
+                html += `
+                    <button data-cat="${escapeHtml(cat.linea)}" class="cat-btn px-4 py-2 rounded-xl text-xs font-heading font-semibold transition ${isActive ? 'bg-gumdrop-500 text-white shadow' : 'bg-navy-800 text-slate-300 hover:bg-white/10 border border-white/10'}">
+                        ${escapeHtml(cat.nombre)} (${cat.cantidad})
+                    </button>
+                `;
+            });
+
+            filtersEl.innerHTML = html;
+            filtersEl.querySelectorAll('.cat-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    activeCategory = btn.getAttribute('data-cat');
+                    renderCategoryFilters();
+                    renderProducts();
+                });
+            });
+        }
+
+        function renderProducts() {
+            const q = searchInput.value.trim().toLowerCase();
+            const sortMode = sortSelect.value;
+
+            let filtered = allProducts.filter(p => {
+                const matchCat = activeCategory === 'ALL' || p.linea === activeCategory;
+                if (!matchCat) return false;
+                if (!q) return true;
+                return (
+                    (p.descripcion && p.descripcion.toLowerCase().includes(q)) ||
+                    (p.articulo && p.articulo.toLowerCase().includes(q)) ||
+                    (p.marca && p.marca.toLowerCase().includes(q)) ||
+                    (p.lineaNombre && p.lineaNombre.toLowerCase().includes(q))
+                );
+            });
+
+            if (sortMode === 'price-asc') {
+                filtered.sort((a, b) => a.precio - b.precio);
+            } else if (sortMode === 'price-desc') {
+                filtered.sort((a, b) => b.precio - a.precio);
+            } else if (sortMode === 'name-asc') {
+                filtered.sort((a, b) => a.descripcion.localeCompare(b.descripcion, 'es'));
+            }
+
+            resultsCountEl.textContent = `Mostrando ${filtered.length} de ${allProducts.length} productos disponibles`;
+
+            if (filtered.length === 0) {
+                gridEl.innerHTML = '';
+                emptyEl.classList.remove('hidden');
+                return;
+            }
+
+            emptyEl.classList.add('hidden');
+            gridEl.innerHTML = filtered.map(p => {
+                const iconClass = getCategoryIcon(p.linea);
+                const waText = encodeURIComponent(`Hola F1 Ayuda Informática, me interesa este producto de la tienda en línea:\n• ${p.descripcion}\n• Clave: ${p.articulo}\n• Precio: ${formatPrice(p.precio)}`);
+                const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${waText}`;
+
+                const mediaHtml = p.imagen
+                    ? `<img src="${escapeHtml(p.imagen)}" alt="${escapeHtml(p.descripcion)}" loading="lazy" class="w-full h-44 object-contain p-4 bg-white" onerror="this.outerHTML='<div class=\\'w-full h-44 bg-marina-50 flex items-center justify-center text-marina-500 text-4xl\\'><i class=\\'${iconClass}\\'></i></div>'">`
+                    : `<div class="w-full h-44 bg-marina-50 flex flex-col items-center justify-center text-marina-500 gap-2">
+                           <i class="${iconClass} text-4xl"></i>
+                           <span class="text-[11px] font-medium text-marina-600/80 uppercase tracking-wider">${escapeHtml(p.lineaNombre)}</span>
+                       </div>`;
+
+                return `
+                    <article class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-md hover:border-marina-500/40 transition flex flex-col overflow-hidden">
+                        <div class="relative border-b border-slate-100">
+                            ${mediaHtml}
+                            <span class="absolute top-3 left-3 bg-navy-900/85 backdrop-blur text-white text-[10px] font-semibold px-2.5 py-1 rounded-full">
+                                ${escapeHtml(p.lineaNombre)}
+                            </span>
+                            <span class="absolute top-3 right-3 bg-gumdrop-50 text-gumdrop-600 border border-gumdrop-100 text-[10px] font-bold px-2.5 py-1 rounded-full">
+                                Stock: ${p.existencia}
+                            </span>
+                        </div>
+                        <div class="p-5 flex-1 flex flex-col justify-between gap-4">
+                            <div>
+                                ${p.marca ? `<span class="text-[11px] font-semibold uppercase tracking-wider text-marina-500 block mb-1">${escapeHtml(p.marca)}</span>` : ''}
+                                <h3 class="font-heading font-bold text-sm text-navy-900 leading-snug line-clamp-2">
+                                    ${escapeHtml(p.descripcion)}
+                                </h3>
+                                <p class="text-[11px] text-slate-400 mt-1.5 font-mono">SKU: ${escapeHtml(p.articulo)}</p>
+                            </div>
+                            <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-3">
+                                <div>
+                                    <span class="text-[11px] text-slate-400 block leading-none">Precio</span>
+                                    <span class="font-heading font-extrabold text-xl text-navy-900">${formatPrice(p.precio)}</span>
+                                </div>
+                                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="bg-gumdrop-500 hover:bg-gumdrop-600 text-white font-heading font-semibold text-xs px-4 py-2.5 rounded-xl transition flex items-center gap-1.5 shadow-sm">
+                                    <i class="fa-brands fa-whatsapp text-sm"></i> Pedir
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        async function loadCatalog() {
+            try {
+                const res = await fetch(`./productos.json?v=${Date.now()}`);
+                if (!res.ok) throw new Error('No se pudo cargar productos.json');
+                const data = await res.json();
+
+                allProducts = data.productos || [];
+                categories = data.categorias || [];
+
+                syncStatusEl.textContent = `${data.total} productos • Act. ${data.actualizadoEn}`;
+                lastUpdatedMobileEl.textContent = `Actualizado: ${data.actualizadoEn}`;
+
+                renderCategoryFilters();
+                renderProducts();
+            } catch (err) {
+                console.error(err);
+                syncStatusEl.textContent = 'Catálogo en mantenimiento';
+                resultsCountEl.textContent = 'No fue posible cargar el catálogo en este momento.';
+            }
+        }
+
+        searchInput.addEventListener('input', renderProducts);
+        sortSelect.addEventListener('change', renderProducts);
+        document.getElementById('reset-filters-btn').addEventListener('click', () => {
+            searchInput.value = '';
+            activeCategory = 'ALL';
+            sortSelect.value = 'default';
+            renderCategoryFilters();
+            renderProducts();
+        });
+
+        loadCatalog();
+    </script>
 </body>
 </html>
