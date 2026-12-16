@@ -1,0 +1,16 @@
+{
+  "costoEnvio": 30,
+  "descripcionEnvio": "Entrega en zona céntrica (límite centro)",
+  "colonias": [
+    "Centro",
+    "Hornos",
+    "Hornos Insurgentes",
+    "Progreso",
+    "Magallanes",
+    "Costa Azul",
+    "Fracc. Farallón",
+    "Fracc. Club Deportivo",
+    "La Laja",
+    "Icacos (zona costera)"
+  ]
+}

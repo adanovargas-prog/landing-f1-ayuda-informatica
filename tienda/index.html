@@ -45,21 +45,27 @@
 
     <!-- Header Tienda -->
     <header class="bg-navy-900 text-white border-b border-white/10 sticky top-0 z-40 shadow-md">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-3">
             <a href="../index.html" class="flex items-center gap-3">
                 <img src="../logo-f1-ayuda.jpg" alt="F1 Ayuda Informática" class="w-11 h-11 rounded-xl object-cover border border-gumdrop-500 bg-white p-0.5">
                 <div>
-                    <span class="font-heading font-bold text-lg block leading-none">F1 Ayuda Informática</span>
-                    <span class="text-xs text-gumdrop-500 font-semibold">TIENDA EN LÍNEA • CATÁLOGO POS</span>
+                    <span class="font-heading font-bold text-base sm:text-lg block leading-none">F1 Ayuda Informática</span>
+                    <span class="text-[11px] sm:text-xs text-gumdrop-500 font-semibold">TIENDA EN LÍNEA • CATÁLOGO POS</span>
                 </div>
             </a>
-            <div class="flex items-center gap-3">
-                <span id="sync-badge" class="hidden md:inline-flex items-center gap-2 text-xs bg-navy-800 border border-white/10 text-slate-300 px-3 py-1.5 rounded-full">
+            <div class="flex items-center gap-2 sm:gap-3">
+                <span id="sync-badge" class="hidden lg:inline-flex items-center gap-2 text-xs bg-navy-800 border border-white/10 text-slate-300 px-3 py-1.5 rounded-full">
                     <span class="w-2 h-2 rounded-full bg-gumdrop-500 animate-pulse"></span>
                     <span id="sync-status-text">Cargando catálogo...</span>
                 </span>
-                <a href="../index.html" class="text-xs sm:text-sm font-semibold bg-white/10 hover:bg-white/15 px-4 py-2.5 rounded-xl transition flex items-center gap-2">
-                    <i class="fa-solid fa-arrow-left"></i> Volver a Inicio
+                <button id="open-cart-btn" class="relative bg-gumdrop-500 hover:bg-gumdrop-600 text-white px-3.5 sm:px-4 py-2.5 rounded-xl font-heading font-semibold text-xs sm:text-sm transition flex items-center gap-2 shadow">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="hidden sm:inline">Carrito</span>
+                    <span id="cart-count-badge" class="bg-navy-900 text-white text-[11px] font-bold px-2 py-0.5 rounded-full">0</span>
+                </button>
+                <a href="../index.html" class="text-xs sm:text-sm font-semibold bg-white/10 hover:bg-white/15 px-3 sm:px-4 py-2.5 rounded-xl transition flex items-center gap-2">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    <span class="hidden md:inline">Inicio</span>
                 </a>
             </div>
         </div>
@@ -77,7 +83,7 @@
                         Catálogo de Productos Disponibles
                     </h1>
                     <p class="text-slate-300 mt-2 max-w-2xl text-sm md:text-base">
-                        Consulta precios y disponibilidad real en <strong>Plaza Digital Local 57</strong>. Pide o aparta cualquier artículo directo por WhatsApp.
+                        Paga en línea con <strong>Mercado Pago</strong> y pasa a recoger a <strong>Plaza Digital Local 57</strong> ($0) o solicita entrega en zona centro (+$30 MXN).
                     </p>
                 </div>
 
@@ -105,9 +111,7 @@
             </div>
 
             <!-- Filtros por Categoría -->
-            <div id="category-filters" class="flex flex-wrap gap-2 mt-7">
-                <!-- Se llena dinámicamente desde productos.json -->
-            </div>
+            <div id="category-filters" class="flex flex-wrap gap-2 mt-7"></div>
         </div>
     </section>
 
@@ -119,9 +123,7 @@
         </div>
 
         <!-- Grid de Productos -->
-        <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-            <!-- Tarjetas generadas dinámicamente -->
-        </div>
+        <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
 
         <!-- Estado vacío -->
         <div id="empty-state" class="hidden bg-white rounded-3xl p-12 border border-slate-200 text-center max-w-xl mx-auto my-8">
@@ -129,7 +131,7 @@
                 <i class="fa-solid fa-box-open"></i>
             </div>
             <h3 class="font-heading text-xl font-bold text-navy-900 mb-2">No encontramos coincidencias</h3>
-            <p class="text-sm text-slate-500 mb-6">Prueba con otra palabra clave o selecciona otra categoría. También puedes preguntarnos directo por WhatsApp si buscas algo especial.</p>
+            <p class="text-sm text-slate-500 mb-6">Prueba con otra palabra clave o selecciona otra categoría. También puedes preguntarnos directo por WhatsApp.</p>
             <button id="reset-filters-btn" class="bg-marina-500 hover:bg-marina-600 text-white font-heading font-semibold text-sm px-6 py-3 rounded-xl transition">
                 Ver todo el catálogo
             </button>
@@ -189,8 +191,124 @@
         <p>F1 Ayuda Informática • Plaza Digital Local 57, Av. Vasco Núñez de Balboa No. 24, Col. Hornos, Acapulco, Gro. • Tel: 744 536 3347 | 744 453 6620</p>
     </footer>
 
+    <!-- Drawer del Carrito -->
+    <div id="cart-backdrop" class="fixed inset-0 bg-navy-950/70 backdrop-blur-sm z-50 hidden">
+        <aside id="cart-drawer" class="fixed right-0 top-0 h-full w-full max-w-md bg-white shadow-2xl flex flex-col justify-between overflow-hidden">
+            <!-- Header Carrito -->
+            <div class="bg-navy-900 text-white px-6 py-5 flex items-center justify-between border-b border-white/10">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-cart-shopping text-gumdrop-500"></i>
+                    <h2 class="font-heading font-bold text-lg">Tu Pedido</h2>
+                </div>
+                <button id="close-cart-btn" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 flex items-center justify-center transition">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Contenido scrolleable -->
+            <div class="flex-1 overflow-y-auto p-6 space-y-6">
+                <!-- Items -->
+                <div id="cart-items-container" class="space-y-3"></div>
+
+                <!-- Modalidad de Entrega -->
+                <div id="delivery-section" class="border-t border-slate-200 pt-5 space-y-3 hidden">
+                    <h3 class="font-heading font-bold text-sm text-navy-900">1. Elige cómo recibir tu compra</h3>
+                    <label class="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 cursor-pointer hover:border-marina-500 transition bg-slate-50">
+                        <input type="radio" name="entrega" value="recoger" checked class="mt-1 accent-gumdrop-500">
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <span class="font-heading font-semibold text-sm text-navy-900">Recoger en Plaza Digital</span>
+                                <span class="text-xs font-bold text-gumdrop-600">$0.00</span>
+                            </div>
+                            <p class="text-xs text-slate-500 mt-0.5">Local 57, Col. Hornos. Presenta tu comprobante digital.</p>
+                        </div>
+                    </label>
+
+                    <label class="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 cursor-pointer hover:border-marina-500 transition bg-slate-50">
+                        <input type="radio" name="entrega" value="envio" class="mt-1 accent-gumdrop-500">
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <span class="font-heading font-semibold text-sm text-navy-900">Entrega Zona Centro</span>
+                                <span id="envio-price-label" class="text-xs font-bold text-marina-600">+$30.00</span>
+                            </div>
+                            <p class="text-xs text-slate-500 mt-0.5">Te lo acercamos a un punto céntrico acordado dentro de estas colonias:</p>
+                            <select id="colonia-select" class="mt-2.5 w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-xs text-navy-900 focus:outline-none focus:border-marina-500 hidden">
+                                <option value="">Selecciona tu colonia...</option>
+                            </select>
+                        </div>
+                    </label>
+
+                    <!-- Datos del cliente -->
+                    <div class="pt-2 space-y-2.5">
+                        <h3 class="font-heading font-bold text-sm text-navy-900">2. Tus datos para el comprobante</h3>
+                        <input id="customer-name" type="text" placeholder="Tu nombre completo" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-marina-500">
+                        <input id="customer-phone" type="tel" placeholder="Tu WhatsApp (10 dígitos)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-marina-500">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Carrito / Totales / Botones -->
+            <div id="cart-footer" class="border-t border-slate-200 bg-slate-50 p-6 space-y-3 hidden">
+                <div class="space-y-1 text-sm">
+                    <div class="flex justify-between text-slate-500">
+                        <span>Subtotal productos</span>
+                        <span id="cart-subtotal">$0.00</span>
+                    </div>
+                    <div class="flex justify-between text-slate-500">
+                        <span>Entrega</span>
+                        <span id="cart-shipping">$0.00</span>
+                    </div>
+                    <div class="flex justify-between font-heading font-extrabold text-lg text-navy-900 pt-2 border-t border-slate-200">
+                        <span>Total a pagar</span>
+                        <span id="cart-total">$0.00</span>
+                    </div>
+                </div>
+
+                <p id="checkout-error" class="hidden text-xs text-red-600 bg-red-50 border border-red-200 rounded-xl p-2.5"></p>
+
+                <button id="pay-mp-btn" class="w-full bg-marina-500 hover:bg-marina-600 text-white font-heading font-bold text-sm py-3.5 rounded-xl transition flex items-center justify-center gap-2 shadow-md">
+                    <i class="fa-solid fa-credit-card"></i>
+                    <span>Pagar ahora con Mercado Pago</span>
+                </button>
+
+                <button id="send-wa-cart-btn" class="w-full bg-gumdrop-500 hover:bg-gumdrop-600 text-white font-heading font-semibold text-xs py-3 rounded-xl transition flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>Apartar o preguntar por WhatsApp</span>
+                </button>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Modal de Comprobante Digital (Retorno Mercado Pago) -->
+    <div id="receipt-modal" class="fixed inset-0 bg-navy-950/75 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-7 shadow-2xl border border-slate-200 text-center space-y-4">
+            <div id="receipt-icon" class="w-16 h-16 rounded-2xl bg-gumdrop-50 text-gumdrop-500 flex items-center justify-center mx-auto text-3xl">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h2 id="receipt-title" class="font-heading text-2xl font-bold text-navy-900">¡Pago Aprobado!</h2>
+            <p id="receipt-subtitle" class="text-sm text-slate-600">Tu compra quedó asegurada. Envíanos tu comprobante digital por WhatsApp para coordinar la entrega o recolección.</p>
+
+            <div id="receipt-details" class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-left text-xs space-y-1.5"></div>
+
+            <a id="receipt-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="w-full bg-gumdrop-500 hover:bg-gumdrop-600 text-white font-heading font-bold text-sm py-3.5 rounded-xl transition flex items-center justify-center gap-2 shadow">
+                <i class="fa-brands fa-whatsapp text-lg"></i> Enviar comprobante por WhatsApp
+            </a>
+            <button id="close-receipt-btn" class="w-full text-xs font-semibold text-slate-500 hover:text-navy-900 py-2">
+                Cerrar y seguir viendo la tienda
+            </button>
+        </div>
+    </div>
+
+    <!-- Toast rápido -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 bg-navy-900 text-white text-xs font-semibold px-4 py-3 rounded-xl shadow-lg border border-gumdrop-500/40 hidden items-center gap-2">
+        <i class="fa-solid fa-check text-gumdrop-500"></i>
+        <span id="toast-text">Producto agregado</span>
+    </div>
+
     <script>
         const WHATSAPP_NUMBER = '527445363347';
+        const CART_STORAGE_KEY = 'f1_tienda_carrito_v1';
+        const LAST_ORDER_KEY = 'f1_tienda_ultimo_pedido_v1';
 
         const LINEA_ICONS = {
             'USB': 'fa-brands fa-usb',
@@ -211,6 +329,8 @@
         let allProducts = [];
         let categories = [];
         let activeCategory = 'ALL';
+        let cart = [];
+        let deliveryConfig = { costoEnvio: 30, colonias: ['Centro', 'Hornos', 'Progreso'] };
 
         const gridEl = document.getElementById('products-grid');
         const emptyEl = document.getElementById('empty-state');
@@ -220,6 +340,14 @@
         const sortSelect = document.getElementById('sort-select');
         const syncStatusEl = document.getElementById('sync-status-text');
         const lastUpdatedMobileEl = document.getElementById('last-updated-mobile');
+
+        const cartBackdrop = document.getElementById('cart-backdrop');
+        const cartCountBadge = document.getElementById('cart-count-badge');
+        const cartItemsContainer = document.getElementById('cart-items-container');
+        const deliverySection = document.getElementById('delivery-section');
+        const cartFooter = document.getElementById('cart-footer');
+        const coloniaSelect = document.getElementById('colonia-select');
+        const checkoutErrorEl = document.getElementById('checkout-error');
 
         function formatPrice(value) {
             return new Intl.NumberFormat('es-MX', {
@@ -237,6 +365,134 @@
 
         function getCategoryIcon(linea) {
             return LINEA_ICONS[linea] || 'fa-solid fa-microchip';
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-text').textContent = msg;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+            clearTimeout(window._toastTimer);
+            window._toastTimer = setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 2200);
+        }
+
+        function loadCartFromStorage() {
+            try {
+                const raw = localStorage.getItem(CART_STORAGE_KEY);
+                cart = raw ? JSON.parse(raw) : [];
+            } catch {
+                cart = [];
+            }
+        }
+
+        function saveCartToStorage() {
+            localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cart));
+        }
+
+        function getSelectedDelivery() {
+            const checked = document.querySelector('input[name="entrega"]:checked');
+            return checked ? checked.value : 'recoger';
+        }
+
+        function addToCart(sku) {
+            const prod = allProducts.find(p => p.articulo === sku);
+            if (!prod) return;
+
+            const existing = cart.find(item => item.articulo === sku);
+            if (existing) {
+                if (existing.cantidad >= prod.existencia) {
+                    showToast(`Máximo disponible: ${prod.existencia} pzas`);
+                    return;
+                }
+                existing.cantidad += 1;
+            } else {
+                cart.push({
+                    articulo: prod.articulo,
+                    descripcion: prod.descripcion,
+                    precio: prod.precio,
+                    existencia: prod.existencia,
+                    cantidad: 1
+                });
+            }
+
+            saveCartToStorage();
+            renderCart();
+            showToast('Agregado al carrito');
+        }
+
+        function updateCartQty(sku, delta) {
+            const idx = cart.findIndex(i => i.articulo === sku);
+            if (idx === -1) return;
+
+            const item = cart[idx];
+            const prod = allProducts.find(p => p.articulo === sku);
+            const maxStock = prod ? prod.existencia : item.existencia;
+
+            const nextQty = item.cantidad + delta;
+            if (nextQty <= 0) {
+                cart.splice(idx, 1);
+            } else if (nextQty > maxStock) {
+                showToast(`Stock máximo: ${maxStock}`);
+                return;
+            } else {
+                item.cantidad = nextQty;
+            }
+
+            saveCartToStorage();
+            renderCart();
+        }
+
+        function renderCart() {
+            const totalQty = cart.reduce((acc, i) => acc + i.cantidad, 0);
+            cartCountBadge.textContent = totalQty;
+
+            if (cart.length === 0) {
+                cartItemsContainer.innerHTML = `
+                    <div class="text-center py-12 text-slate-400">
+                        <i class="fa-solid fa-cart-plus text-4xl mb-3 block text-slate-300"></i>
+                        <p class="font-heading font-semibold text-slate-600">Tu carrito está vacío</p>
+                        <p class="text-xs mt-1">Agrega productos del catálogo para pagar en línea o apartar por WhatsApp.</p>
+                    </div>
+                `;
+                deliverySection.classList.add('hidden');
+                cartFooter.classList.add('hidden');
+                return;
+            }
+
+            deliverySection.classList.remove('hidden');
+            cartFooter.classList.remove('hidden');
+
+            cartItemsContainer.innerHTML = cart.map(item => `
+                <div class="flex items-center justify-between gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                    <div class="min-w-0 flex-1">
+                        <p class="font-heading font-semibold text-xs text-navy-900 truncate">${escapeHtml(item.descripcion)}</p>
+                        <p class="text-[11px] text-slate-400 font-mono">${escapeHtml(item.articulo)} • ${formatPrice(item.precio)} c/u</p>
+                    </div>
+                    <div class="flex items-center gap-1.5 shrink-0">
+                        <button onclick="updateCartQty('${escapeHtml(item.articulo)}', -1)" class="w-7 h-7 rounded-lg bg-white border border-slate-300 hover:bg-slate-100 text-xs font-bold">-</button>
+                        <span class="w-6 text-center text-xs font-bold text-navy-900">${item.cantidad}</span>
+                        <button onclick="updateCartQty('${escapeHtml(item.articulo)}', 1)" class="w-7 h-7 rounded-lg bg-white border border-slate-300 hover:bg-slate-100 text-xs font-bold">+</button>
+                    </div>
+                </div>
+            `).join('');
+
+            const entrega = getSelectedDelivery();
+            const subtotal = cart.reduce((acc, i) => acc + (i.precio * i.cantidad), 0);
+            const shipping = entrega === 'envio' ? Number(deliveryConfig.costoEnvio || 30) : 0;
+            const total = subtotal + shipping;
+
+            if (entrega === 'envio') {
+                coloniaSelect.classList.remove('hidden');
+            } else {
+                coloniaSelect.classList.add('hidden');
+            }
+
+            document.getElementById('cart-subtotal').textContent = formatPrice(subtotal);
+            document.getElementById('cart-shipping').textContent = shipping > 0 ? formatPrice(shipping) : 'Gratis ($0.00)';
+            document.getElementById('cart-total').textContent = formatPrice(total);
         }
 
         function renderCategoryFilters() {
@@ -301,9 +557,6 @@
             emptyEl.classList.add('hidden');
             gridEl.innerHTML = filtered.map(p => {
                 const iconClass = getCategoryIcon(p.linea);
-                const waText = encodeURIComponent(`Hola F1 Ayuda Informática, me interesa este producto de la tienda en línea:\n• ${p.descripcion}\n• Clave: ${p.articulo}\n• Precio: ${formatPrice(p.precio)}`);
-                const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${waText}`;
-
                 const mediaHtml = p.imagen
                     ? `<img src="${escapeHtml(p.imagen)}" alt="${escapeHtml(p.descripcion)}" loading="lazy" class="w-full h-44 object-contain p-4 bg-white" onerror="this.outerHTML='<div class=\\'w-full h-44 bg-marina-50 flex items-center justify-center text-marina-500 text-4xl\\'><i class=\\'${iconClass}\\'></i></div>'">`
                     : `<div class="w-full h-44 bg-marina-50 flex flex-col items-center justify-center text-marina-500 gap-2">
@@ -330,14 +583,14 @@
                                 </h3>
                                 <p class="text-[11px] text-slate-400 mt-1.5 font-mono">SKU: ${escapeHtml(p.articulo)}</p>
                             </div>
-                            <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-3">
+                            <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
                                 <div>
                                     <span class="text-[11px] text-slate-400 block leading-none">Precio</span>
                                     <span class="font-heading font-extrabold text-xl text-navy-900">${formatPrice(p.precio)}</span>
                                 </div>
-                                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="bg-gumdrop-500 hover:bg-gumdrop-600 text-white font-heading font-semibold text-xs px-4 py-2.5 rounded-xl transition flex items-center gap-1.5 shadow-sm">
-                                    <i class="fa-brands fa-whatsapp text-sm"></i> Pedir
-                                </a>
+                                <button onclick="addToCart('${escapeHtml(p.articulo)}')" class="bg-gumdrop-500 hover:bg-gumdrop-600 text-white font-heading font-semibold text-xs px-3.5 py-2.5 rounded-xl transition flex items-center gap-1.5 shadow-sm">
+                                    <i class="fa-solid fa-cart-plus"></i> Agregar
+                                </button>
                             </div>
                         </div>
                     </article>
@@ -345,11 +598,188 @@
             }).join('');
         }
 
-        async function loadCatalog() {
+        async function handleMercadoPagoCheckout() {
+            checkoutErrorEl.classList.add('hidden');
+            if (cart.length === 0) return;
+
+            const entrega = getSelectedDelivery();
+            const colonia = coloniaSelect.value;
+            const nombre = document.getElementById('customer-name').value.trim();
+            const telefono = document.getElementById('customer-phone').value.trim();
+
+            if (entrega === 'envio' && !colonia) {
+                checkoutErrorEl.textContent = 'Por favor selecciona tu colonia para calcular la entrega de $30.';
+                checkoutErrorEl.classList.remove('hidden');
+                return;
+            }
+
+            if (!nombre || !telefono) {
+                checkoutErrorEl.textContent = 'Por favor escribe tu nombre y WhatsApp para tu comprobante.';
+                checkoutErrorEl.classList.remove('hidden');
+                return;
+            }
+
+            const btn = document.getElementById('pay-mp-btn');
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Conectando con Mercado Pago...';
+
             try {
-                const res = await fetch(`./productos.json?v=${Date.now()}`);
-                if (!res.ok) throw new Error('No se pudo cargar productos.json');
+                const res = await fetch('/api/crear-pago', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        items: cart.map(i => ({ articulo: i.articulo, cantidad: i.cantidad })),
+                        entrega,
+                        colonia,
+                        cliente: { nombre, telefono }
+                    })
+                });
+
                 const data = await res.json();
+                if (!res.ok) {
+                    throw new Error(data.error || 'No se pudo iniciar el pago.');
+                }
+
+                const subtotal = cart.reduce((acc, i) => acc + (i.precio * i.cantidad), 0);
+                const shipping = entrega === 'envio' ? Number(deliveryConfig.costoEnvio || 30) : 0;
+
+                localStorage.setItem(LAST_ORDER_KEY, JSON.stringify({
+                    orderId: data.order_id,
+                    items: cart,
+                    entrega,
+                    colonia: entrega === 'envio' ? colonia : 'Plaza Digital Local 57',
+                    nombre,
+                    telefono,
+                    subtotal,
+                    shipping,
+                    total: data.total
+                }));
+
+                window.location.href = data.init_point;
+            } catch (err) {
+                checkoutErrorEl.textContent = err.message;
+                checkoutErrorEl.classList.remove('hidden');
+                btn.disabled = false;
+                btn.innerHTML = '<i class="fa-solid fa-credit-card"></i> <span>Pagar ahora con Mercado Pago</span>';
+            }
+        }
+
+        function handleWhatsAppCart() {
+            if (cart.length === 0) return;
+            const entrega = getSelectedDelivery();
+            const colonia = coloniaSelect.value;
+            const nombre = document.getElementById('customer-name').value.trim();
+            const subtotal = cart.reduce((acc, i) => acc + (i.precio * i.cantidad), 0);
+            const shipping = entrega === 'envio' ? Number(deliveryConfig.costoEnvio || 30) : 0;
+            const total = subtotal + shipping;
+
+            const lines = cart.map(i => `• ${i.cantidad}x ${i.descripcion} (${i.articulo}) - ${formatPrice(i.precio * i.cantidad)}`);
+            const entregaTexto = entrega === 'envio'
+                ? `Entrega Zona Centro (+$${shipping}) - Colonia: ${colonia || 'Por definir'}`
+                : 'Recoger en Plaza Digital Local 57 ($0)';
+
+            const msg = [
+                'Hola F1 Ayuda Informática, quiero apartar/pedir estos productos:',
+                ...lines,
+                `Entrega: ${entregaTexto}`,
+                nombre ? `Nombre: ${nombre}` : '',
+                `Total: ${formatPrice(total)}`
+            ].filter(Boolean).join('\n');
+
+            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+        }
+
+        function checkPaymentReturn() {
+            const params = new URLSearchParams(window.location.search);
+            const pago = params.get('pago');
+            if (!pago) return;
+
+            const paymentId = params.get('payment_id') || params.get('collection_id') || 'N/A';
+            const extRef = params.get('external_reference') || '';
+            let savedOrder = null;
+            try {
+                savedOrder = JSON.parse(localStorage.getItem(LAST_ORDER_KEY) || 'null');
+            } catch {
+                savedOrder = null;
+            }
+
+            const modal = document.getElementById('receipt-modal');
+            const iconEl = document.getElementById('receipt-icon');
+            const titleEl = document.getElementById('receipt-title');
+            const subEl = document.getElementById('receipt-subtitle');
+            const detailsEl = document.getElementById('receipt-details');
+            const waBtn = document.getElementById('receipt-wa-btn');
+
+            if (pago === 'aprobado') {
+                iconEl.className = 'w-16 h-16 rounded-2xl bg-gumdrop-50 text-gumdrop-500 flex items-center justify-center mx-auto text-3xl';
+                iconEl.innerHTML = '<i class="fa-solid fa-circle-check"></i>';
+                titleEl.textContent = '¡Pago Aprobado!';
+                subEl.textContent = 'Tu compra quedó confirmada. Envíanos tu comprobante por WhatsApp para entregar o preparar tu pedido.';
+                cart = [];
+                saveCartToStorage();
+                renderCart();
+            } else if (pago === 'pendiente') {
+                iconEl.className = 'w-16 h-16 rounded-2xl bg-amber-50 text-amber-500 flex items-center justify-center mx-auto text-3xl';
+                iconEl.innerHTML = '<i class="fa-solid fa-clock"></i>';
+                titleEl.textContent = 'Pago Pendiente';
+                subEl.textContent = 'Tu pago está en proceso (por ejemplo OXXO o transferencia). Cuando se acredite, envíanos tu comprobante.';
+            } else {
+                iconEl.className = 'w-16 h-16 rounded-2xl bg-red-50 text-red-500 flex items-center justify-center mx-auto text-3xl';
+                iconEl.innerHTML = '<i class="fa-solid fa-circle-xmark"></i>';
+                titleEl.textContent = 'Pago No Completado';
+                subEl.textContent = 'El pago fue cancelado o rechazado. Puedes intentarlo de nuevo o pedir por WhatsApp.';
+            }
+
+            const folio = extRef || (savedOrder ? savedOrder.orderId : 'N/A');
+            const entregaInfo = savedOrder
+                ? (savedOrder.entrega === 'envio' ? `Entrega Zona Centro ($${savedOrder.shipping}) - Col. ${savedOrder.colonia}` : 'Recoger en Plaza Digital Local 57')
+                : 'Por confirmar';
+
+            const itemsHtml = savedOrder && savedOrder.items
+                ? savedOrder.items.map(i => `<div>• ${i.cantidad}x ${escapeHtml(i.descripcion)} (${formatPrice(i.precio * i.cantidad)})</div>`).join('')
+                : '';
+
+            detailsEl.innerHTML = `
+                <div><strong>Folio pedido:</strong> ${escapeHtml(folio)}</div>
+                <div><strong>ID Pago Mercado Pago:</strong> ${escapeHtml(paymentId)}</div>
+                ${savedOrder ? `<div><strong>Cliente:</strong> ${escapeHtml(savedOrder.nombre)} (${escapeHtml(savedOrder.telefono)})</div>` : ''}
+                <div><strong>Entrega:</strong> ${escapeHtml(entregaInfo)}</div>
+                ${itemsHtml ? `<div class="pt-1.5 border-t border-slate-200 mt-1.5 space-y-1">${itemsHtml}</div>` : ''}
+                ${savedOrder ? `<div class="pt-1.5 border-t border-slate-200 font-bold text-navy-900">Total: ${formatPrice(savedOrder.total)}</div>` : ''}
+            `;
+
+            const waLines = [
+                `Hola F1 Ayuda Informática, te envío mi comprobante de pago (${pago.toUpperCase()}):`,
+                `• Folio: ${folio}`,
+                `• ID Mercado Pago: ${paymentId}`,
+                savedOrder ? `• Cliente: ${savedOrder.nombre} (${savedOrder.telefono})` : '',
+                `• Entrega: ${entregaInfo}`,
+                savedOrder ? `• Total: ${formatPrice(savedOrder.total)}` : ''
+            ].filter(Boolean).join('\n');
+
+            waBtn.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waLines)}`;
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        async function loadCatalog() {
+            loadCartFromStorage();
+            try {
+                const [prodRes, zonasRes] = await Promise.all([
+                    fetch(`./productos.json?v=${Date.now()}`),
+                    fetch(`./zonas-entrega.json?v=${Date.now()}`).catch(() => null)
+                ]);
+
+                if (zonasRes && zonasRes.ok) {
+                    deliveryConfig = await zonasRes.json();
+                    document.getElementById('envio-price-label').textContent = `+$${Number(deliveryConfig.costoEnvio || 30).toFixed(2)}`;
+                    coloniaSelect.innerHTML = '<option value="">Selecciona tu colonia...</option>' +
+                        (deliveryConfig.colonias || []).map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join('');
+                }
+
+                if (!prodRes.ok) throw new Error('No se pudo cargar productos.json');
+                const data = await prodRes.json();
 
                 allProducts = data.productos || [];
                 categories = data.categorias || [];
@@ -359,12 +789,36 @@
 
                 renderCategoryFilters();
                 renderProducts();
+                renderCart();
+                checkPaymentReturn();
             } catch (err) {
                 console.error(err);
                 syncStatusEl.textContent = 'Catálogo en mantenimiento';
                 resultsCountEl.textContent = 'No fue posible cargar el catálogo en este momento.';
             }
         }
+
+        document.getElementById('open-cart-btn').addEventListener('click', () => {
+            cartBackdrop.classList.remove('hidden');
+        });
+        document.getElementById('close-cart-btn').addEventListener('click', () => {
+            cartBackdrop.classList.add('hidden');
+        });
+        cartBackdrop.addEventListener('click', (e) => {
+            if (e.target === cartBackdrop) cartBackdrop.classList.add('hidden');
+        });
+
+        document.querySelectorAll('input[name="entrega"]').forEach(radio => {
+            radio.addEventListener('change', renderCart);
+        });
+
+        document.getElementById('pay-mp-btn').addEventListener('click', handleMercadoPagoCheckout);
+        document.getElementById('send-wa-cart-btn').addEventListener('click', handleWhatsAppCart);
+        document.getElementById('close-receipt-btn').addEventListener('click', () => {
+            document.getElementById('receipt-modal').classList.add('hidden');
+            document.getElementById('receipt-modal').classList.remove('flex');
+            window.history.replaceState({}, document.title, window.location.pathname);
+        });
 
         searchInput.addEventListener('input', renderProducts);
         sortSelect.addEventListener('change', renderProducts);
