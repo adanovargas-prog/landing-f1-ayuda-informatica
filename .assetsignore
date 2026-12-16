@@ -1,0 +1,5 @@
+.git
+.assetsignore
+worker.js
+wrangler.jsonc
+BRAND_GUIDE.md

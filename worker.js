@@ -1,6 +1,4 @@
-export async function onRequestPost(context) {
-    const { request, env } = context;
-
+async function handleCrearPago(request, env) {
     const corsHeaders = {
         "Content-Type": "application/json; charset=utf-8",
         "Access-Control-Allow-Origin": "*"
@@ -33,8 +31,8 @@ export async function onRequestPost(context) {
 
         const origin = new URL(request.url).origin;
 
-        // Validar precios y existencias reales contra productos.json del sitio
-        const catalogRes = await fetch(`${origin}/tienda/productos.json?v=${Date.now()}`);
+        // Leer catálogo oficial directamente desde los assets estáticos del Worker
+        const catalogRes = await env.ASSETS.fetch(new Request(`${origin}/tienda/productos.json`));
         if (!catalogRes.ok) {
             throw new Error("No se pudo leer el catálogo oficial de productos.");
         }
@@ -82,7 +80,7 @@ export async function onRequestPost(context) {
 
         let costoEnvio = 0;
         if (entrega === "envio") {
-            const zonasRes = await fetch(`${origin}/tienda/zonas-entrega.json?v=${Date.now()}`);
+            const zonasRes = await env.ASSETS.fetch(new Request(`${origin}/tienda/zonas-entrega.json`));
             const zonasData = zonasRes.ok ? await zonasRes.json() : { costoEnvio: 30, colonias: [] };
             costoEnvio = Number(zonasData.costoEnvio || 30);
 
@@ -164,13 +162,27 @@ export async function onRequestPost(context) {
     }
 }
 
-export async function onRequestOptions() {
-    return new Response(null, {
-        status: 204,
-        headers: {
-            "Access-Control-Allow-Origin": "*",
-            "Access-Control-Allow-Methods": "POST, OPTIONS",
-            "Access-Control-Allow-Headers": "Content-Type"
+export default {
+    async fetch(request, env) {
+        const url = new URL(request.url);
+
+        if (url.pathname === "/api/crear-pago") {
+            if (request.method === "OPTIONS") {
+                return new Response(null, {
+                    status: 204,
+                    headers: {
+                        "Access-Control-Allow-Origin": "*",
+                        "Access-Control-Allow-Methods": "POST, OPTIONS",
+                        "Access-Control-Allow-Headers": "Content-Type"
+                    }
+                });
+            }
+            if (request.method === "POST") {
+                return handleCrearPago(request, env);
+            }
+            return new Response("Method Not Allowed", { status: 405 });
         }
-    });
-}
+
+        return env.ASSETS.fetch(request);
+    }
+};
