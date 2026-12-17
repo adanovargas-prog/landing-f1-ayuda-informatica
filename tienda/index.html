@@ -193,95 +193,97 @@
 
     <!-- Drawer del Carrito -->
     <div id="cart-backdrop" class="fixed inset-0 bg-navy-950/70 backdrop-blur-sm z-50 hidden">
-        <aside id="cart-drawer" class="fixed right-0 top-0 h-full w-full max-w-md bg-white shadow-2xl flex flex-col justify-between overflow-hidden">
+        <aside id="cart-drawer" class="fixed right-0 top-0 h-dvh w-full max-w-md bg-white shadow-2xl flex flex-col overflow-hidden">
             <!-- Header Carrito -->
-            <div class="bg-navy-900 text-white px-6 py-5 flex items-center justify-between border-b border-white/10">
+            <div class="bg-navy-900 text-white px-4 py-3.5 sm:px-6 sm:py-5 flex items-center justify-between border-b border-white/10 shrink-0">
                 <div class="flex items-center gap-2.5">
                     <i class="fa-solid fa-cart-shopping text-gumdrop-500"></i>
-                    <h2 class="font-heading font-bold text-lg">Tu Pedido</h2>
+                    <h2 class="font-heading font-bold text-base sm:text-lg">Tu Pedido</h2>
                 </div>
                 <button id="close-cart-btn" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 flex items-center justify-center transition">
                     <i class="fa-solid fa-xmark"></i>
                 </button>
             </div>
 
-            <!-- Contenido scrolleable -->
-            <div class="flex-1 overflow-y-auto p-6 space-y-6">
-                <!-- Items -->
-                <div id="cart-items-container" class="space-y-3"></div>
+            <!-- Contenido + Footer scrolleable (adaptable a móvil horizontal y escritorio) -->
+            <div class="flex-1 min-h-0 overflow-y-auto overscroll-contain flex flex-col justify-between">
+                <div class="p-4 sm:p-6 space-y-5">
+                    <!-- Items -->
+                    <div id="cart-items-container" class="space-y-3"></div>
 
-                <!-- Modalidad de Entrega -->
-                <div id="delivery-section" class="border-t border-slate-200 pt-5 space-y-3 hidden">
-                    <h3 class="font-heading font-bold text-sm text-navy-900">1. Elige cómo recibir tu compra</h3>
-                    <label class="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 cursor-pointer hover:border-marina-500 transition bg-slate-50">
-                        <input type="radio" name="entrega" value="recoger" checked class="mt-1 accent-gumdrop-500">
-                        <div class="flex-1">
-                            <div class="flex items-center justify-between">
-                                <span class="font-heading font-semibold text-sm text-navy-900">Recoger en Plaza Digital</span>
-                                <span class="text-xs font-bold text-gumdrop-600">$0.00</span>
+                    <!-- Modalidad de Entrega -->
+                    <div id="delivery-section" class="border-t border-slate-200 pt-5 space-y-3 hidden">
+                        <h3 class="font-heading font-bold text-sm text-navy-900">1. Elige cómo recibir tu compra</h3>
+                        <label class="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 cursor-pointer hover:border-marina-500 transition bg-slate-50">
+                            <input type="radio" name="entrega" value="recoger" checked class="mt-1 accent-gumdrop-500">
+                            <div class="flex-1">
+                                <div class="flex items-center justify-between">
+                                    <span class="font-heading font-semibold text-sm text-navy-900">Recoger en Plaza Digital</span>
+                                    <span class="text-xs font-bold text-gumdrop-600">$0.00</span>
+                                </div>
+                                <p class="text-xs text-slate-500 mt-0.5">Local 57, Col. Hornos. Presenta tu comprobante digital.</p>
                             </div>
-                            <p class="text-xs text-slate-500 mt-0.5">Local 57, Col. Hornos. Presenta tu comprobante digital.</p>
-                        </div>
-                    </label>
+                        </label>
 
-                    <label class="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 cursor-pointer hover:border-marina-500 transition bg-slate-50">
-                        <input type="radio" name="entrega" value="envio" class="mt-1 accent-gumdrop-500">
-                        <div class="flex-1">
-                            <div class="flex items-center justify-between">
-                                <span class="font-heading font-semibold text-sm text-navy-900">Entrega Zona Centro</span>
-                                <span id="envio-price-label" class="text-xs font-bold text-marina-600">+$30.00</span>
+                        <label class="flex items-start gap-3 p-3.5 rounded-xl border border-slate-200 cursor-pointer hover:border-marina-500 transition bg-slate-50">
+                            <input type="radio" name="entrega" value="envio" class="mt-1 accent-gumdrop-500">
+                            <div class="flex-1">
+                                <div class="flex items-center justify-between">
+                                    <span class="font-heading font-semibold text-sm text-navy-900">Entrega Zona Centro</span>
+                                    <span id="envio-price-label" class="text-xs font-bold text-marina-600">+$30.00</span>
+                                </div>
+                                <p class="text-xs text-slate-500 mt-0.5">Te lo acercamos a un punto céntrico acordado dentro de estas colonias:</p>
+                                <select id="colonia-select" class="mt-2.5 w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-xs text-navy-900 focus:outline-none focus:border-marina-500 hidden">
+                                    <option value="">Selecciona tu colonia...</option>
+                                </select>
                             </div>
-                            <p class="text-xs text-slate-500 mt-0.5">Te lo acercamos a un punto céntrico acordado dentro de estas colonias:</p>
-                            <select id="colonia-select" class="mt-2.5 w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-xs text-navy-900 focus:outline-none focus:border-marina-500 hidden">
-                                <option value="">Selecciona tu colonia...</option>
-                            </select>
+                        </label>
+
+                        <!-- Datos del cliente -->
+                        <div class="pt-2 space-y-2.5">
+                            <h3 class="font-heading font-bold text-sm text-navy-900">2. Tus datos para el comprobante</h3>
+                            <input id="customer-name" type="text" placeholder="Tu nombre completo" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-marina-500">
+                            <input id="customer-phone" type="tel" placeholder="Tu WhatsApp (10 dígitos)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-marina-500">
                         </div>
-                    </label>
-
-                    <!-- Datos del cliente -->
-                    <div class="pt-2 space-y-2.5">
-                        <h3 class="font-heading font-bold text-sm text-navy-900">2. Tus datos para el comprobante</h3>
-                        <input id="customer-name" type="text" placeholder="Tu nombre completo" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-marina-500">
-                        <input id="customer-phone" type="tel" placeholder="Tu WhatsApp (10 dígitos)" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-marina-500">
-                    </div>
-                </div>
-            </div>
-
-            <!-- Footer Carrito / Totales / Botones -->
-            <div id="cart-footer" class="border-t border-slate-200 bg-slate-50 p-6 space-y-3 hidden">
-                <div class="space-y-1 text-sm">
-                    <div class="flex justify-between text-slate-500">
-                        <span>Subtotal productos</span>
-                        <span id="cart-subtotal">$0.00</span>
-                    </div>
-                    <div class="flex justify-between text-slate-500">
-                        <span>Entrega</span>
-                        <span id="cart-shipping">$0.00</span>
-                    </div>
-                    <div class="flex justify-between font-heading font-extrabold text-lg text-navy-900 pt-2 border-t border-slate-200">
-                        <span>Total a pagar</span>
-                        <span id="cart-total">$0.00</span>
                     </div>
                 </div>
 
-                <p id="checkout-error" class="hidden text-xs text-red-600 bg-red-50 border border-red-200 rounded-xl p-2.5"></p>
+                <!-- Footer Carrito / Totales / Botones -->
+                <div id="cart-footer" class="mt-auto border-t border-slate-200 bg-slate-50 p-4 sm:p-6 space-y-3 hidden">
+                    <div class="space-y-1 text-sm">
+                        <div class="flex justify-between text-slate-500">
+                            <span>Subtotal productos</span>
+                            <span id="cart-subtotal">$0.00</span>
+                        </div>
+                        <div class="flex justify-between text-slate-500">
+                            <span>Entrega</span>
+                            <span id="cart-shipping">$0.00</span>
+                        </div>
+                        <div class="flex justify-between font-heading font-extrabold text-lg text-navy-900 pt-2 border-t border-slate-200">
+                            <span>Total a pagar</span>
+                            <span id="cart-total">$0.00</span>
+                        </div>
+                    </div>
 
-                <button id="pay-mp-btn" class="w-full bg-marina-500 hover:bg-marina-600 text-white font-heading font-bold text-sm py-3.5 rounded-xl transition flex items-center justify-center gap-2 shadow-md">
-                    <i class="fa-solid fa-credit-card"></i>
-                    <span>Pagar ahora con Mercado Pago</span>
-                </button>
+                    <p id="checkout-error" class="hidden text-xs text-red-600 bg-red-50 border border-red-200 rounded-xl p-2.5"></p>
 
-                <button id="send-wa-cart-btn" class="w-full bg-gumdrop-500 hover:bg-gumdrop-600 text-white font-heading font-semibold text-xs py-3 rounded-xl transition flex items-center justify-center gap-2">
-                    <i class="fa-brands fa-whatsapp text-base"></i>
-                    <span>Apartar o preguntar por WhatsApp</span>
-                </button>
+                    <button id="pay-mp-btn" class="w-full bg-marina-500 hover:bg-marina-600 text-white font-heading font-bold text-sm py-3.5 rounded-xl transition flex items-center justify-center gap-2 shadow-md">
+                        <i class="fa-solid fa-credit-card"></i>
+                        <span>Pagar ahora con Mercado Pago</span>
+                    </button>
+
+                    <button id="send-wa-cart-btn" class="w-full bg-gumdrop-500 hover:bg-gumdrop-600 text-white font-heading font-semibold text-xs py-3 rounded-xl transition flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span>Apartar o preguntar por WhatsApp</span>
+                    </button>
+                </div>
             </div>
         </aside>
     </div>
 
     <!-- Modal de Comprobante Digital (Retorno Mercado Pago) -->
-    <div id="receipt-modal" class="fixed inset-0 bg-navy-950/75 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
-        <div class="bg-white rounded-3xl max-w-md w-full p-7 shadow-2xl border border-slate-200 text-center space-y-4">
+    <div id="receipt-modal" class="fixed inset-0 bg-navy-950/75 backdrop-blur-sm z-50 hidden items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-md w-full max-h-[90dvh] overflow-y-auto my-auto p-6 sm:p-7 shadow-2xl border border-slate-200 text-center space-y-4">
             <div id="receipt-icon" class="w-16 h-16 rounded-2xl bg-gumdrop-50 text-gumdrop-500 flex items-center justify-center mx-auto text-3xl">
                 <i class="fa-solid fa-circle-check"></i>
             </div>
