@@ -1,6 +1,6 @@
 {
-    "actualizadoEn":  "2026-12-16 14:07:41",
-    "total":  88,
+    "actualizadoEn":  "2026-12-16 23:56:21",
+    "total":  87,
     "categorias":  [
                        {
                            "linea":  "USB",
@@ -13,14 +13,14 @@
                            "cantidad":  12
                        },
                        {
-                           "linea":  "LIMP",
-                           "nombre":  "LIMPIEZA",
-                           "cantidad":  11
-                       },
-                       {
                            "linea":  "MOUSES",
                            "nombre":  "MOUSES",
                            "cantidad":  11
+                       },
+                       {
+                           "linea":  "LIMP",
+                           "nombre":  "LIMPIEZA",
+                           "cantidad":  10
                        },
                        {
                            "linea":  "RED",
@@ -330,16 +330,6 @@
                           "imagen":  null
                       },
                       {
-                          "articulo":  "615604113089615604034094",
-                          "descripcion":  "ALCOHOL ISOPROPILICO  1LT PERFECT",
-                          "precio":  150,
-                          "existencia":  5,
-                          "linea":  "LIMP",
-                          "lineaNombre":  "LIMPIEZA",
-                          "marca":  "PERFECT CHOICE",
-                          "imagen":  null
-                      },
-                      {
                           "articulo":  "615604034094",
                           "descripcion":  "ALCOHOL ISOPROPILICO  1LT PERFECT",
                           "precio":  150,
@@ -573,7 +563,7 @@
                           "articulo":  "7502262802727",
                           "descripcion":  "MOUSE PAD GAMER NACEB 61 X 31 CM / 3MM DE GROSOR",
                           "precio":  200,
-                          "existencia":  5,
+                          "existencia":  6,
                           "linea":  "PROTECCIÓN",
                           "lineaNombre":  "PROTECCION",
                           "marca":  "SYS",
@@ -603,7 +593,7 @@
                           "articulo":  "7502262802895",
                           "descripcion":  "ANTENA INALAMBRICA USB",
                           "precio":  250,
-                          "existencia":  5,
+                          "existencia":  4,
                           "linea":  "RED",
                           "lineaNombre":  "RED",
                           "marca":  "NACEB",
